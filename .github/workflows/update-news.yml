@@ -1,0 +1,42 @@
+name: Update News Feed
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "data/news.json"
+      - "README.md"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest international and economic news
+        run: python3 scripts/fetch_news.py
+
+      - name: Commit updated news snapshot
+        run: |
+          if [ -n "$(git status --porcelain data/news.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/news.json
+            git commit -m "chore: update news snapshot"
+            git push
+          else
+            echo "No news updates to commit."
+          fi

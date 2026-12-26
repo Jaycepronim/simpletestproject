@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GLOBAL WIRE — 실시간 국제 · 경제 뉴스</title>
+  <meta
+    name="description"
+    content="주요 국제 및 경제 뉴스를 한눈에 실시간으로 확인하는 간결한 에디토리얼 뉴스 브리핑 페이지입니다."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <div class="utility-bar__left">
+        <span class="live-status" id="liveStatus">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span id="liveStatusText">피드 연결 중…</span>
+        </span>
+        <span class="divider-dot" aria-hidden="true">·</span>
+        <time class="mono-text" id="kstClock" aria-live="off">--:--:-- KST</time>
+      </div>
+      <div class="utility-bar__right">
+        <label class="auto-refresh-label" for="autoRefreshSelect">
+          <span>자동 갱신</span>
+          <select id="autoRefreshSelect" aria-label="자동 갱신 주기">
+            <option value="0">끄기</option>
+            <option value="300000">5분</option>
+            <option value="600000" selected>10분</option>
+          </select>
+        </label>
+        <button type="button" class="refresh-btn" id="refreshBtn">
+          <svg class="refresh-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+            <path d="M3 3v5h5" />
+            <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+            <path d="M16 16h5v5" />
+          </svg>
+          <span>실시간 갱신</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="container">
+      <div class="masthead__top">
+        <span class="masthead__edition mono-text" id="todayDate">--</span>
+        <h1 class="masthead__title">GLOBAL WIRE</h1>
+        <span class="masthead__edition masthead__edition--right">국제 · 경제 실시간 브리핑</span>
+      </div>
+      <p class="masthead__meta" id="lastUpdatedMeta">
+        Google 뉴스 · BBC World · CNBC Economy 공개 피드 집계
+      </p>
+    </div>
+  </header>
+
+  <nav class="toolbar" aria-label="뉴스 필터">
+    <div class="container toolbar__inner">
+      <div class="tabs" role="tablist" aria-label="카테고리 선택">
+        <button type="button" class="tab is-active" role="tab" aria-selected="true" data-category="all" id="tabAll">
+          전체 <span class="tab-count mono-text" id="countAll">0</span>
+        </button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-category="international" id="tabIntl">
+          국제 <span class="tab-count mono-text" id="countIntl">0</span>
+        </button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-category="economy" id="tabEcon">
+          경제 <span class="tab-count mono-text" id="countEcon">0</span>
+        </button>
+      </div>
+
+      <div class="toolbar__controls">
+        <div class="lang-toggle" role="group" aria-label="언어 필터">
+          <button type="button" class="lang-btn is-active" data-lang="all" id="langAll">전체</button>
+          <button type="button" class="lang-btn" data-lang="ko" id="langKo">한국어</button>
+          <button type="button" class="lang-btn" data-lang="en" id="langEn">EN</button>
+        </div>
+
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="키워드 검색 (예: 금리, 환율, 미국)"
+            aria-label="뉴스 키워드 검색"
+            autocomplete="off"
+          />
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container main-content" id="mainContent">
+    <div class="notice-banner" id="noticeBanner" role="status" hidden></div>
+
+    <section class="lead-section" id="leadSection" aria-label="주요 헤드라인" hidden></section>
+
+    <section class="news-section" id="newsContent" aria-live="polite">
+      <div class="skeleton-grid" id="loadingSkeleton">
+        <div class="skeleton-card skeleton-card--wide"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+      </div>
+    </section>
+
+    <div class="empty-state" id="emptyState" hidden>
+      <p class="empty-state__title">조건에 맞는 기사가 없습니다.</p>
+      <p class="empty-state__desc">검색어를 지우거나 다른 카테고리·언어를 선택해 보세요.</p>
+      <button type="button" class="reset-btn" id="resetFiltersBtn">필터 초기화</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <strong class="site-footer__brand">GLOBAL WIRE</strong>
+        <p class="site-footer__text">
+          본 페이지는 공개 RSS 피드(Google 뉴스 KR, BBC World, CNBC Economy)의 헤드라인과 링크를
+          실시간으로 정리해 보여줍니다. 각 기사의 저작권은 원 언론사에 있습니다.
+        </p>
+      </div>
+      <div class="site-footer__links mono-text">
+        <span id="sourceSummary">소스 대기 중</span>
+        <a
+          href="https://github.com/Jaycepronim/simpletestproject"
+          target="_blank"
+          rel="noopener noreferrer"
+        >GitHub Repository ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
