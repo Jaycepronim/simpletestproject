@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:02:15.079329Z",
+  "updatedAt": "2026-12-26T14:03:03.488728Z",
   "totalCount": 72,
   "feeds": [
     {
@@ -84,15 +84,15 @@
       "publishedAt": "2026-12-26T11:20:02Z"
     },
     {
-      "id": "903a447be204",
-      "title": "\"AI로 얼굴까지 훔친 북한 해커들...영상통화 유도해 가상화폐 탈취\"",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kejVjc2Iyc1N1aDN3VTFhbkpNX00zc2hOb1BIRzZwSDNKNzZWMDJtWXotclFlcXdIVEdsX2xCV1ZneXF5a3d4cU9IMlNVZVZNYlpwU056OVpzNElxNWc?oc=5",
-      "source": "YTN",
+      "id": "70e5f2fbb3a9",
+      "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHS2hXbGctb29zR2FEQjF2S2dkSTVJdzJOdTE1dlB3ZmM4bmNRYXV3WDJzMk11M2tfVEZnVTR2ZFhKeEFmc28yVEg0WTB1OWlVMVhDRXd5SlNLanZkYlc3ZFNWcnVPUzg5WFE?oc=5",
+      "source": "AI타임스",
       "feed": "gnews-kr-business",
       "category": "economy",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-26T09:08:00Z"
+      "publishedAt": "2026-12-26T11:12:05Z"
     },
     {
       "id": "c0155ff61ac5",
@@ -205,17 +205,6 @@
       "publishedAt": "2026-12-26T06:13:03Z"
     },
     {
-      "id": "b5ae2940f2a2",
-      "title": "1억 넣어 8400만원 날릴 판인데…상폐 공포까지 덮쳤다 [이수의 ETF줌인]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03TWwtejBPTk43a3NmYXZkUFQ5WlJBNnc2NVF6SWVtbjdCR1pIWjA5M2lya21EZU9zTDV0TTJISXlPTmRtcF8xU01yeXp2a0Q5V2JDSEJvcTJ6QQ?oc=5",
-      "source": "한국경제",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T06:00:02Z"
-    },
-    {
       "id": "fcf5966fd2b4",
       "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53Rjd1bFZvYUVta2U1d2dpb3gyb1cwOEo2ZHAtdjZRNDdxVlJPbHhVVV9COWE2LWExVXFIUU1fYi0zYTV3X1BmVW5JU3gyaGxOVEFlaXN1T0R4QQ?oc=5",
@@ -236,6 +225,17 @@
       "lang": "en",
       "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "publishedAt": "2026-12-26T05:10:00Z"
+    },
+    {
+      "id": "9e444a2c756f",
+      "title": "크리스마스를 앞두고 월가가 상승세를 보였지만, 2027년 전망에 대해서는 시장 의견이 분분하다.",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcFo3bzBNckxDQUJPYV96ZWs5YmxIZVl0cmM4X0Y1ZS1tWHNia042VHlrQUgta0J4WnFCYl9LeDJybEdFVUtDbTI5czhDaG93QWxoMFhfckJ0TklZMW9PYnpzTThla2JnREVjZ1lCNU55cHJwa3ZYanpEZFJsUHEyelFiY1FhcENRQVZMOWFSMVptN0puT3VNTkR2MWhCenRvdTUyZm1hZXlQZkI3?oc=5",
+      "source": "Vietnam.vn",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-26T04:45:13Z"
     },
     {
       "id": "b6267b7a62ea",
@@ -271,15 +271,15 @@
       "publishedAt": "2026-12-26T02:19:14Z"
     },
     {
-      "id": "a7bce844e7d8",
-      "title": "中·미얀마·태국 \"온라인사기 용의자 478명 체포\"",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0NFdGbXFFRU16RUx3ZERQNHhBSGxBUzhhNXJSNEhieVpDSGsyenJRb2pYZ2huOHk1Z2pNUm5icnVDSlVMNG44cC1TR193QVR1VVBhczJkdWU5UXFwM2FfaWRLc2I1ZDQ?oc=5",
-      "source": "연합뉴스TV",
+      "id": "7abacb4a897b",
+      "title": "中·미얀마·태국 공조로 온라인사기 용의자 478명 체포",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNck1hUGVGRzAtWVVQTFRPQ1NDZEpzMnQ4Z0ZubW1BV21MTXUwSzRkM21FN0VjVXc5WHFsc1RzZ25yc2tDeS1Yd0UxWDlZWDdvOUNZWWFNWmQtSkHSAWBBVV95cUxOaGRjNWJidlpyaEhzLWpyWDZ2T0VjZV9EUENzd3VDWjJNaHo3anZhMnNIaVh4eXd4V05KT2FOWS01OWFweWN3eEg0ZjYtNDk2TEdFeWdPWWpvMEx6NVBlQzc?oc=5",
+      "source": "연합뉴스",
       "feed": "gnews-kr-world",
       "category": "international",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-26T02:15:00Z"
+      "publishedAt": "2026-12-26T02:08:54Z"
     },
     {
       "id": "9100a868dc84",
@@ -337,6 +337,17 @@
       "publishedAt": "2026-12-26T00:02:20Z"
     },
     {
+      "id": "5815de7f1447",
+      "title": "\"아직도 털릴 게 남았다\" 개인정보 유출, 왜 반복되나",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVSEV2ZEZFX3doVWliS2NubUdXNUFjc251YkNVVWdRMGNtb1RxakJPNWVkb0F3Zm9ETGt3UThOaXpxeDZIbzF2UDBabHVxMzR5bjU2RWpSRTVhOGtFNk1uTmlPTWFHN2s4QWdZUU1TbkM?oc=5",
+      "source": "연합인포맥스",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-25T23:52:36Z"
+    },
+    {
       "id": "5f5253a9360e",
       "title": "[사이언스영상] 스타십 통째로 돌아왔다…로켓 재사용 시대 '성큼'",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81SEV5Njlkbm1xVFhKSEs3M0ZVUHozbmE4Yzd3R3FZRmpMd2x0amFLRTg4U0dTbERDUGVhOHdPeWtQRDNTcGdBd3AycGtFbXJjX3B0Rw?oc=5",
@@ -381,6 +392,17 @@
       "publishedAt": "2026-12-25T21:01:04Z"
     },
     {
+      "id": "71c37c633ee9",
+      "title": "한반도 서해상 ’별 모양’ 미확인 현상…미군 기밀 영상 공개",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9URmE3TFNxT0llMmZBQVFPdG9GMTBPaGJSd2FLemRMakdjT0g3M21NVXh5elJFRGZZOVdmcG5XeUh1dVBGMzhiR3FfSEc2NHJJRWJuR0xXYmZaNUVDUENHbXlncV80Zkk?oc=5",
+      "source": "연합뉴스TV",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-25T20:45:00Z"
+    },
+    {
       "id": "3d1df3fbc920",
       "title": "\"SK 주식도 분할\"...'가문 후광' 아닌 '기여도'가 결정",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EQ1pqalV6YzBmcG04Wlo3RnJDZFUxNWxsSEFoWG1saUxKSl9XTkNsWkJCdjk1N0JHM0JOaXp3RE5JbURYaUsyREhlOWpFMUlTYXFFUUFQb2RGcmQwYnc?oc=5",
@@ -392,17 +414,6 @@
       "publishedAt": "2026-12-25T20:43:00Z"
     },
     {
-      "id": "439ad131d1aa",
-      "title": "이스라엘군, 성탄 전야 가자지구 공습‥\"무기 제조시설 파괴\"",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZWXNMQWNHUkV3MFE4OVM1WUJZTzlTRXowMjlpRlk5d2Q1UWFnTzg5UU11NTlyQ21IV2hLMDI0RmtIb0RFWFdDVHFBaFk0ZnZXM2RWc1pHZ2pDWlctZno4Nk0yX2JnaV9VU0hXX3M2RHZ2WXZ1RlHSAXZBVV95cUxNRlk3bzI3WEc1a3RFYWpGeE5MekM5UXVwMzdaSmExU054VkloZ0Z0LTFnTnBtcGR1ZXhQTnY1eUFnMk85MDh1Q0E1UE5qOFQ1WklRdEtzbDFBenFyLVllajk2WXNJX0JEVl93TWhfRWZVRTkxZmFB?oc=5",
-      "source": "MBC 뉴스",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-25T19:35:57Z"
-    },
-    {
       "id": "aa6cec9ae0e6",
       "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
       "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
@@ -412,17 +423,6 @@
       "lang": "en",
       "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
       "publishedAt": "2026-12-25T19:26:38Z"
-    },
-    {
-      "id": "6119983c30f4",
-      "title": "한반도 서해상 '미확인 이상현상', 美국방부 UFO 사이트에 공개",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LRkw3eDIzNmpTSXZZR3lZT2wtUFp4VmlqUEFwNjJXZjFkd3BFUDlCcUppTDlaVDAydTAzTk1JN2o3STdiSFk2ekQ0dlVqdnpXRGJSOVFVbFkxR03SAWBBVV95cUxOcW90YUVRVG9wMTRSRDFIOS1XWnBGelNpWllla1ZaRFJDTjFzcGpQeUNwUU9DTFlSdGd6ampwLTFUQUNzaTBVVTU3VUVhMnNmVFNtTV9mMkw4YzVCMG0ySUM?oc=5",
-      "source": "연합뉴스",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-25T19:07:08Z"
     },
     {
       "id": "7c3b4e44d171",
@@ -445,6 +445,17 @@
       "lang": "ko",
       "summary": "",
       "publishedAt": "2026-12-25T16:51:31Z"
+    },
+    {
+      "id": "624f5cd5225c",
+      "title": "이스라엘, 성탄 전야에도 가자지구 공습…\"하마스 무기제조시설·무기고 파괴\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FSnBYbmgyakE5LUhjdjZibUwtVDhEcDVac0hjTGExN3R4MDRscTI2VVdybms1V29STml4dnVid2tIRUVBNVloY0t5amx2OGh3ckcwaktSaEtLdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-25T16:36:50Z"
     },
     {
       "id": "57e756783225",
@@ -480,15 +491,15 @@
       "publishedAt": "2026-12-25T14:01:20Z"
     },
     {
-      "id": "6d424aab2872",
-      "title": "청와대, 연말연시 민관군 ’사이버 위협’ 대응태세 점검",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00Y2J3aWNVYTdkY3U5S1dwWnVCXy1iT2J4SjVQREwxV3Z5MFh4U0dnMHZyZ3BYdGt6cDl4c2lPcUg0U21uc3J3aW1scE5yRTJ3N2xaLXNudG5nQmVUWkVTbzlpWTNBc2c?oc=5",
-      "source": "연합뉴스TV",
+      "id": "33c6fdb1ccbc",
+      "title": "키스하고 질투하고 코딩하고…오픈AI 에이전트들 기이한 결혼식",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTVUNWLWY3Z1hjSG05QlpxdlViREx6LW5lOXAtNDU0OTVObFM2VTBselc1Y2twSzRWdHduNE5RSHY1STJmWWZXNGU4YU1WMUxMbWFzenZJNEd2cUHSAWBBVV95cUxPdmQ5d3MyWlgwS3Zqa2dJQ0U4QVI2QXBfLXVBZUI0NU83QTdlWG9rRW1jQUdqUlpISG1pM244X0FFX3lLbkdNTzE2akFRTG5WSGVRcktqSGpRU2VfWU5Tbk0?oc=5",
+      "source": "연합뉴스",
       "feed": "gnews-kr-business",
       "category": "economy",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-25T06:03:00Z"
+      "publishedAt": "2026-12-25T12:12:56Z"
     },
     {
       "id": "8d514a58f5f4",
@@ -544,17 +555,6 @@
       "lang": "ko",
       "summary": "",
       "publishedAt": "2026-12-25T00:09:00Z"
-    },
-    {
-      "id": "34fc9fd81bfd",
-      "title": "[뉴욕마켓워치] 산타랠리 첫날 美中 충돌 불안감…주식↑달러↓채권 혼조",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XUjFFZ3RuRTBYemE4M2ExelMweEdiX181eHFzbTdnN1dzelVkRW1BdnJ1ODBqUDFjX2xyMmJlaWYzczY4M0l1WnFzY1Q0ZzlSMEUxRlJGdGl6MWdoU2tvLWF0Mk53b1ZqZ3hZVUZEbEg?oc=5",
-      "source": "연합인포맥스",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-24T23:25:46Z"
     },
     {
       "id": "e7f87889f2d3",
