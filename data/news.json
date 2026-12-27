@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:03:33.559267Z",
+  "updatedAt": "2026-12-27T09:03:40.166724Z",
   "totalCount": 72,
   "feeds": [
     {
@@ -29,48 +29,37 @@
   ],
   "items": [
     {
-      "id": "d5a3b5ac62d1",
-      "title": "일본 폭설에 신치토세 공항 결항...삿포로 적설량 57cm",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53U0cyM2REeklwc1lrVDItdmVwTEJMX21hQ1pqdVVNUTlLR2ZDZHpFckE0dEhBaFJkS0RZcGxNVGdEdEN4cjRnYzhnZ1QxdGM3S19ZTmFaaER6QjlzdHc?oc=5",
-      "source": "YTN",
+      "id": "05cb6996691e",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "feed": "bbc-world",
+      "category": "international",
+      "lang": "en",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "publishedAt": "2026-12-27T08:33:11Z"
+    },
+    {
+      "id": "7f647bf995bc",
+      "title": "'사형선고' 방글라 前총리 귀국 임박…폭동 확산에 1명 사망",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBcHhzcXFpNzFoMmpNUVZFRncwZHJ4Nko0aUxDdVZhYjdKNWsyYWo4UlczNGdvQ0tMLXlHOGNkazNMOFZ4czFZOWo0VmlPd3RyelVvSXFoWjVRYUnSAWBBVV95cUxOcE5oZmdNUDZYQ3FSeTJ6YXZqUHRxRzAxMzd5SHA5bHdRT0VjcnhMYkI4XzVrLWdKTFZIcWFLNmppc1cxeEIwWWFSeUhYbTRjNXRMdVpxTDExN2dMakRnaGQ?oc=5",
+      "source": "연합뉴스",
       "feed": "gnews-kr-world",
       "category": "international",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-27T01:41:00Z"
+      "publishedAt": "2026-12-27T08:02:27Z"
     },
     {
-      "id": "055010623ec9",
-      "title": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3RkTTJwR3lFT0M5dWtSZXFEbUc5NVhsT01QNjZWN0tGMk1YakNiU0o0M2dQSEF6MDM1R3BlMEFwai1uYm1RUVlIdVZVRmRPUzdQUi1WaEo1MFBpaFVJbXlsY2VrdnhhRkprSEhkSWY1UzJ5cE5UR09rNGVMLXo1b0E0ZC1SZ9IBmgFBVV95cUxQS1FnWW5FZEt2SG1XMDJsSFhQWFZQaVUxUThsR0JIQXdtV1RhUkthMTFfV1ZqVGtpWE5tWi1qeHhNd3VMQ2FpUlNrSFg1UUdRZ0EwRXJoMndCS2k2Ym96bkhRUld2NlhHX1NQY3lBMVpEVUxwSWUzYmwzcHBoN2c3RnZ4ZUNOM1p5OXlaTEs2ZkVlaWNVU0RRTEdB?oc=5",
-      "source": "Chosunbiz",
+      "id": "0318c35c152b",
+      "title": "“세차장 50m인데 걸어가라고?”…모두의 AI, 오답 잡고 기능 확장",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzbVFjQ1V1YVRKbC1mOTJIYnBxZXc1aWp1X0RxOFZWclZWU1dTRndwamJXZFR5Ry1iNDVDcEhHLVZiZ28tbUZMcGxTTi1wdG1EOUp3UzNaOGpCX1VtLVdCcGFRc3lveDdEWVE0SmdDUQ?oc=5",
+      "source": "서울신문",
       "feed": "gnews-kr-business",
       "category": "economy",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-27T01:05:00Z"
-    },
-    {
-      "id": "33c4f78e1d4d",
-      "title": "삼성전자, 고효율 히트펌프 냉난방시스템 ‘EHS 올인원’ 국내 출시 – 삼성전자 뉴스룸",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPdkt1aGVwZFBXdFQ2YjlKYXA5NEphMXRVWndZUkZNS2RvY0k0TU9nZ2x4NUtyVWhlZm5tWG02V2tLQjB3Qk5lbDRYXzJxSkl5STZNMUhMOW5sTGdtSnppWDhjRnA2dTlzQUJORElNTnJlckNXbkRxcUEtNHBGR3doNVlWcDQtczBXMVA4T2VoVlJrQm1BMzB1RTRyS196d3VXbGZVa2tTMlpVXzZjVGJLNDRsSUlQNllRd0RtWXJOMDBHclQ4NENGTUNqdXJGN01HeV9IYUhZbGhmTm5QVkpFZ21OWnZUcS1kUUR5dEd6VFhUT3RFNDVMVHVJTUE0QzFrcEtMRERxTV9jN3FkZVlPZG54OGJfeU95dHItSHVKWVlWdW1lOEw5bXd5cEpubHdNN2NXR2pBZm1ocTZEaE9v?oc=5",
-      "source": "samsung.com",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-27T01:00:00Z"
-    },
-    {
-      "id": "65d45be85fdf",
-      "title": "10대 건설사, 올해 분양 8만5344가구… 목표 물량의 65% 그쳐",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdDFqZDFDOFdOTnI0TWxMMDJOYVFPS0FTLVRsTU1DNEtoOUVDOHI2S1B3RDhzWUk5MVlrMFFlZ2xDZkV1cDNEdWU0V2VEWXVTNkVGVmVOTV9OejZVVmNQd2ktSkhBQkFRak85SXpYSDc4RmZKalJHT01OV1dYSTZRdXVIM3FEUm9kSEcyZHRpUkM2ZjdQd1BQTtIBrAFBVV95cUxPYVItWERKOVVtNUNXY0JyWml6c2lqYWU3d3dodWs5MTBQV1UzNEFjcVdsajV6bVBkWkdSVmV0SXBkb1BWTGhrclc0RGJ0bnRpSUtaZl80TEIwUUpyMjd2VjZYRGVsdTdEa0JJTzAwUHhEa3I1Y1FrZ0czV0lyWkUyeHhmSURzdTlhZjZhQ3pRNWNsOHBzRGJoTUdhQzhqbjV6c1hyR1VxT0l1RXdR?oc=5",
-      "source": "Chosunbiz",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-27T00:41:00Z"
+      "publishedAt": "2026-12-27T07:49:07Z"
     },
     {
       "id": "22f841187941",
@@ -81,66 +70,308 @@
       "category": "international",
       "lang": "en",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "publishedAt": "2026-12-27T00:40:13Z"
+      "publishedAt": "2026-12-27T07:45:52Z"
     },
     {
-      "id": "52dc0ac4bde0",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "id": "f7bd499870bf",
+      "title": "이스라엘, 레바논 공습해 헤즈볼라 군사령관 제거",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uRGlnZDdJVFFfcGp4Z2dpdFZuSllZOS1xU2wzV0JxZHhkWUdOREkwVEJtWlpMTjU0d2FJX0RzRkM0MHNEUy0yNmxRRFpfTlo4akp4QzhPNGc4NWJGXzBzUkstQXRfQzg?oc=5",
+      "source": "연합뉴스TV",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T07:42:00Z"
+    },
+    {
+      "id": "c945c36a41c4",
+      "title": "특검, '공추비 의혹' 노태악 전 선관위원장 28일 소환 조사",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQVBNR3l5Qmg1dklWeGp5SE8wZm8zdnlwQWxRblF5cTVSQUNHeTlJU0dibkNzSTdEbG9TdEZKREJPdVI5bklfLW1PTXNBalBJR1J4QWhBS0Z5emVUSnhmUXczaF92Vm9JOU1EYjhhZ9IBc0FVX3lxTE9CME1tZWlfbUMyUzFYNXh6bEZsVHBLTTVTbGYxS0szdkVqSV9LS3pnN3FiRmNHaWstSmhpV1M4cGtJeVRFemtrVk1TTmtQeG02elVwd1RTUURSU0VKZ2VYS2lGSnc3SmNNb2RUM042enBLNFk?oc=5",
+      "source": "대전일보",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T07:37:00Z"
+    },
+    {
+      "id": "b19cadbe73c2",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "feed": "bbc-world",
+      "category": "international",
+      "lang": "en",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+      "publishedAt": "2026-12-27T07:26:19Z"
+    },
+    {
+      "id": "148f64eb3d43",
+      "title": "작년 상승률 1위 코스피, 올해는 4위로 ‘뚝’…상하반기 온탕에서 냉탕으로",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXQllESzNRcjI0X18xdFpZRXNBSUU0UkFyanoxWXkweXJJMGtBYkJ1RGlZYXhTZlFkX3lvcjhiN3JMMWl4eUx4ZWFBYTB3QmhsZ0VuNUxZSWY2QkNfbm5FdjU2VGl1d0E?oc=5",
+      "source": "한겨레",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T07:25:00Z"
+    },
+    {
+      "id": "f796a7b62234",
+      "title": "“쿠바 군사 개입 검토 중”이라는 트럼프···공화·민주 양당서 “의회 승인 없는 공격 안 돼” 반발",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pbm81Q1p2ZjM5N3M0S1RBSDVadWJ5d2hxQmVUVkRfZExrT1lzbjdJY2xNQy1tNDdpSURtZVpzODJ1MUEwU0ZUWGhXWTM1TFJLd0JBRHA1WXNRQdIBX0FVX3lxTE90Tk9FMHU1QXg0cGRSeEFkSmk0X0hONGNBSDBobWlUQ2l5UGtsT0VUZzNReVRjSEp0elk4M2VGMGFVVDlSMFVjY2ZkV1lCc0NMcUxDaHY5NHY2aXNQT1lV?oc=5",
+      "source": "경향신문",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T07:11:00Z"
+    },
+    {
+      "id": "ac4cfee5590a",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "feed": "bbc-world",
       "category": "international",
       "lang": "en",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "publishedAt": "2026-12-27T00:38:41Z"
+      "publishedAt": "2026-12-27T06:48:17Z"
     },
     {
-      "id": "2e6793934a64",
-      "title": "백신도 치료제도 없는데…'치명률 50%' 에볼라 사태에 사망자 7000명 넘었다",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkLU1GQVE5ZE1vUnZJT0pRTGZvelFBa0NSNlQxSXpoMjNxWEMzTHl5bVZyWDg5SktQUTI4M3JNd3hxbWhZUTkzUmxzblF5dw?oc=5",
-      "source": "전자신문",
+      "id": "2a3a86926c87",
+      "title": "‘성탄절 참변’ 나이지리아…구호식량 받으려다 이틀간 39명 압사",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeGZIT0tuZHRPSnJwU1RzVTR3UDRzcnZZalA5dHJtN0R1OUt0U2Y0RnEtZFBESUotUkJvNlE1bFd2VGxGSHJsVHVmNkVURGdVazJsbWt6ajZTdkk4UUh5T3VhOVpZdWtJYy1vdHJ4T0tjNHUxR0dodU9FWFkzeWdJX0hB?oc=5",
+      "source": "한겨레",
       "feed": "gnews-kr-world",
       "category": "international",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-27T00:19:00Z"
+      "publishedAt": "2026-12-27T06:36:00Z"
     },
     {
-      "id": "837f37dcd63a",
-      "title": "이라크 친이란 무장조직, 바그다드 미 대사관 공개 위협",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ySTdXNTN4NVotYzlrUnl3T1dHdmk3a2JVeFJodWpkaFk3XzJXS3hRbzVfTHlVQUtIYXNLVDktNFVqaE5GVGxQQkxGWEc0czcyRFBJd21Yb2NsTVNkSTZwMlk0RGstbGs?oc=5",
+      "id": "9586841f433e",
+      "title": "트럼프의 남미 우파 연대 ’흔들’…경제난에 치안 악화",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83bjNKNlU5VXFJb1hPbWVRVktOcF9VSXJYdl9CV2todEpJS1RuLXN1NXhWeHFacXFWSjFZSExyMG9nYmVBeUxEOFBCd1F2NFlWMWVERkE5Ujd4NHBEaDI1dW5HWExnODg?oc=5",
       "source": "연합뉴스TV",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T06:25:00Z"
+    },
+    {
+      "id": "d64fb8a39a5c",
+      "title": "실속형부터 프리미엄, 경험형 선물까지…백화점 업계 설 선물 사전예약 진행",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HNl9fT0JZWGFta1VYR0ktc3lzeXlIWXRyZS0zbDI3WUt1ZVMzbmpPMGJQd3JXNmNIUXVDa0JiRGlYSnU2dW0tVTdKNGVUZkpPZzQ4MmlReU1LNmM?oc=5",
+      "source": "경기일보",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T06:09:21Z"
+    },
+    {
+      "id": "fa1905fb3c7c",
+      "title": "네이버클라우드 해킹에 공공 200여곳 영향‥해커 형사고소 추진",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzemRhdERQZlNDTXVpcWtJclNPZGk3VlBsdzRXeEE2Z0ZDTGcxMV9DUWNDa05GTU8xeTBod2x1YjR1NXJRdTNyZVJEQjh6M3g2Q2V3SXdtWXpUOXNGem56OFZnM19WOWJxemZHTFJ5QjVGeGoyX3fSAXZBVV95cUxOZm9YXzh4X2FNdzRGUnVNTzlnYk4xaXJ3T19kZ0Y0c3cxQlV5QWx5QWhhZHdIem11NVZXREg1Q292WkMzYlZXc3BORzhrTVkxdGVqb0lPeUM3aWR0a0prbFl1THlzb3JDdG1oMDNMa19fRFVuRERn?oc=5",
+      "source": "MBC 뉴스",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T05:59:31Z"
+    },
+    {
+      "id": "d0ae53daee6b",
+      "title": "피해자 얼굴 훔치고 인맥까지 분석···챗GPT·제미나이로 무장한 북한 해커들",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SGtmWS1uUkU4VHBCYjRWQzVodS1uS2dBVER0a2FDN1hRYUtzcnB1QzdRa0FZM1F6YzlpdEIyQXd4dWRsOUNCXzNEMHZNOE5jZlB1ZEJZUlBxd9IBX0FVX3lxTE9QeWw0STN3X3ZSSm9kTkNBbHY3YlF2ekFFNUZWczlWeU1idlRTTXZraFM3Q0VIZmZtdm1EdWFfbVZ4cUNnVlhINV9OaXdWQy13OUlDMXZMWW14T2NNV2F3?oc=5",
+      "source": "경향신문",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T05:35:00Z"
+    },
+    {
+      "id": "92079ab37c33",
+      "title": "푸틴 만난 러시아 기업인들 \"우크라 전쟁 2년 더\"",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWZOaWNuTDZzU3dQOVViY0JKSi1VUEc1MmVNd2VZZUZBMWZHb2s0b3J6RWI2NFMzN3dfZjcxSWNXYVN3WU8tYzA4dE85MWpyTHY4MzdJLUI5LUt1SVJOSTd5ODRrYm15RHJiOXRoZ29ZQ2pOTFVURFRvRlNWLWN6N1VwY2lzUVlCRFhuZk9NMEdiSFJNZGs1UjNCMng4dw?oc=5",
+      "source": "조선일보",
       "feed": "gnews-kr-world",
       "category": "international",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-27T00:03:00Z"
+      "publishedAt": "2026-12-27T05:34:00Z"
     },
     {
-      "id": "a21d7fe01fec",
-      "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdkdIQm1ZR2paTjBfcGE3bUhyZDRKWVdIclZIRWY3SW9VUUlRZzN0VjBnWGxSazQyY1lKS28xZkl0c05BalVBOFJZMWF0RHdnalFTaHRZRGZ4QQ?oc=5",
+      "id": "982485a51f61",
+      "title": "[단독] ‘긍정왕’ 노무라의 변심?…“새해 반도체 랠리는 어렵다”",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaN19uLXJiYXpBNXQ0d01pNWlDdmhiREhTSUpoQWlZNHk0czdxX0ZIMXVaOS1lbFBQd0JoODNZTGNNZ1p6TlpheEdKTElkcHNUSVE?oc=5",
+      "source": "매일경제",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T05:25:52Z"
+    },
+    {
+      "id": "9189042ffb8d",
+      "title": "강남 3구 내렸지만…도봉·노원 오르며 서울 아파트값 0.22% 상승",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FaWw4YTRzYmRtVmlqaDZ3aDg0ZmMtOFdRQ0Y4eURTWWFUMHlzODJ3RHBPeDR0ZE1iZmExdE81eEdzMl9ZcTFjZGw2eEx2V1Y4OXVTb1JKa2ZrZw?oc=5",
       "source": "한국경제",
       "feed": "gnews-kr-business",
       "category": "economy",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-27T00:00:02Z"
+      "publishedAt": "2026-12-27T05:13:15Z"
     },
     {
-      "id": "a92061055111",
-      "title": "미군, 카리브해 병력 증강…주유엔 미국 대사 \"쿠바 정권 고립\"",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKanFaeEZYeEdtTU1ENE92Tm9oZHkzczJaMVlxSVg2dElib3d5Y2dsVVBhc0lLekZOU0l1TWMwYjNOOGZsU0NhUEdQM04yYmthZkhGME1oaHpSNXd0eXlxeGVLOXpuR1E?oc=5",
-      "source": "연합뉴스TV",
+      "id": "fc20410af36f",
+      "title": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBseEdzUm9oU3lWTmdTdXpTRF9iYVpzVGVwemxZY2F0VGp1U3lYY0tNQm1jOGRmQUdiYUhUSENYTWlld0dXRGdSQzFaTkpzd21kcWg5Z2RR?oc=5",
+      "source": "지디넷코리아",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T03:26:08Z"
+    },
+    {
+      "id": "025320d49f1a",
+      "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81V1d3UDNMdGhHdWVSWGFybDNPanlZenlSNVB0dS1kUkxScG01NXZDUVhYYk81WTVtMGx0ZENGazdSdEg0Zm14M2toYTZiZVQyMVpTM25BUTJLb0nSAWBBVV95cUxQRkVnSUgwdWxXTElsM3BOeUpqc3ozSGsxRF92TUh4OHlTandIeUMwOEFVcU1mY25VTXc2VVJMWlBjeTJSYzNwWEhRVGxURmpHRENZT3BOYklQT1hEX3BGdzg?oc=5",
+      "source": "연합뉴스",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T03:00:01Z"
+    },
+    {
+      "id": "1131a3374153",
+      "title": "반도체 경기 기대감 역대 최고인데…제조업 전망은 ‘79’로 하락",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1udUxKSk05QkdMYW13TVJ5NndkNHBrQ3ZiTW1hOWtYOHR6QXVHTkU0YWhaRHk4ejVERC0wZEpBb1k2cTVNWlM2RG8xQUhSLXQtOWM5UzRiWlpGUdIBX0FVX3lxTFA3bFRZR2NVTzJyOHlubXkxOGRYM1dUQ1RaMlVjWEEtRnFkVUpnS01WS3lFd2RjaEZRemE4VmFiNUN5VFBGTmJSM0JZRERPNGZIVjYtVThta01JeHNYRkJ3?oc=5",
+      "source": "경향신문",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T03:00:00Z"
+    },
+    {
+      "id": "4de50e38d447",
+      "title": "지구 반대편은 한여름 폭염…펄펄 끓는 브라질 해변 '북적'",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10S3IyM213TWJScmk1YzRDOFRhVDZWLVNlNFpST3N5R1N5TmhSejlsSTE3bTlvLTJ2MTIzQUtHVkpFNWJyT1Jxbm1tOXNSWkkxNUVmX19mUExjcHZkNXZrOEFwNkRsWUVNMWE4dlNQam9kdkMzSVJYVQ?oc=5",
+      "source": "연합뉴스",
       "feed": "gnews-kr-world",
       "category": "international",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-27T00:00:00Z"
+      "publishedAt": "2026-12-27T02:50:29Z"
     },
     {
-      "id": "27ff83bcecb3",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "id": "9ffce9b40e99",
+      "title": "\"北·이란 같은 독재\" 네타냐후 맹비난에 반정부 시위 격화(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VdjZIZXhTWUo3YXZTc19RS0o1b3lfczA4SUhZZ2J6VFlwV0dnbXJ4RGFIQy1RT1BrX25ONV9ubHczVTY0M0pMQUtqTGxlSE5hNG1vQmRzLWxzV282R0FsUF93?oc=5",
+      "source": "뉴스1",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T02:27:36Z"
+    },
+    {
+      "id": "ee6ccbdb92a5",
+      "title": "부동산 상위 1% 컷은 34억, 중위가격은 1.7억···갈수록 심화하는 부동산 양극화",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZT3pVeWowMDZSRWl5QUlUVElOeWVncUZHZnFzN3Blc3NBZmNPTHdWVkwxVjlXTlU0dUx6RHgzU0VibVFZb2Z5SDRlX2lpd0V5al9Ta3VmTHh3Z9IBX0FVX3lxTE9YYVdiTTJUb1JHYnlOUzQ4Z3AxbmNnaXY3RHdMWWw0emxqOFNFWWxjQlJVUTR1MExIMlh6VzQya0ZKVzZxbmhsSV9LQlp4Wkp2SkhvaEd3Mms0UWlZeEtV?oc=5",
+      "source": "경향신문",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T01:54:00Z"
+    },
+    {
+      "id": "bb2cb8fc65d6",
+      "title": "SK하이닉스, 차세대 메모리 ‘HBM4E’ 8단 양산 개시",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41UkNjTGtYc1F0eDFUVmdGd1hzNUpHdjU4Mllncm5RdHJfZXdKS0VPSzF3b1VqRkJ4TzJwV3BEQ0gtUTJZZ2F5Q0FnbUNCMllCWkRROUJMMGkxMHpncVc2b0R4M1VjQnQyc3c?oc=5",
+      "source": "한겨레",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T01:32:00Z"
+    },
+    {
+      "id": "18cdc91be164",
+      "title": "오리온 “협력사 소통 시스템 등 해킹…개인정보 2,440건 유출”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85bWhxMFNOZkhjaVFJWDYtMFBCMFdpVno1VnBmWFdMYVZsVnlJenRHWElsajhOanJmdDA3bmZiMXFuazM2RXlqVFIxZzM0RTNJRFM1SWRFM2huamM?oc=5",
+      "source": "KBS 뉴스",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T01:02:00Z"
+    },
+    {
+      "id": "28ca9c56d9b1",
+      "title": "EU, 러시아산 LNG에 빗장…운반선 유럽 입항 서둘러",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aMExQemlQdHZqQ24zUFlkQV9XV3RDMTZmOS1JRVU4ejd0bTVTcjd5amJkR2dnYVlfTlluMEN3SFZ1aEM2R2hYR1ZRb281YmpRV05jalhuYlBTRHdSSUtoTW54LWN5aVU?oc=5",
+      "source": "연합뉴스TV",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T00:46:00Z"
+    },
+    {
+      "id": "b584690c057e",
+      "title": "日폭설에 신치토세공항 결항 등 피해…눈놀이하던 3세 사망",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UOXZMS0VEeXBvakZqWEw5YkRCVmd0Zkd5b21xYmo2V0JHaW54cl8wOG50dnRSRTRleDhwektoQ2dHLWJZTFhvemZsOHd6TE1JZGZMQVNrUGFacmfSAWBBVV95cUxNZFBiaWVreTEzYzNaeXVoQU91ZGFhaFQ1d2NuNlJIaFNGbHZLckhkQXdHYWZiTGQ0eVNYNlZERVhOM1RuVmRfWXR4QkV0MjJBZ05xOUJCU0FNbWpJUG9Tbno?oc=5",
+      "source": "연합뉴스",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T00:38:26Z"
+    },
+    {
+      "id": "53c353940ed1",
+      "title": "’3년간 보험료 반값’에 5세대 실손 전환 증가…당국 기대엔 못 미쳐",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mNEZyeXBGZV9VWUJOV0N0NnJfTWF2Y1VyV3B6ZEhQSFk3eFBiMnF4MENUWmVZNDRXQ2wySU1ZSG1EV0gxdWRLcUViY1RXSjZTZ0pDQW1vbnE3d2NadHZtOVhxUDJHY3c?oc=5",
+      "source": "연합뉴스TV",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T00:24:00Z"
+    },
+    {
+      "id": "eeefbb3307a6",
+      "title": "러 ‘사보타주’에 임계점 다다른 유럽… 짙어지는 전쟁 그림자 [세계는 지금]",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4djFodFF6UWRwLVIwNGFKSVcyYy04MVZ6dEQtTUJRVmdsMUZ4NDJ6ZjFZYmZvT1VHQXpZQkQteUNPdEJkODJ0ekFYVnlKXzR1Z3FaZnU3djY?oc=5",
+      "source": "세계일보",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-27T00:19:34Z"
+    },
+    {
+      "id": "3b109566ccdc",
+      "title": "도미니카공화국, 쿠바행 디젤유 압수…美 압박 강화 속 조치",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHZNRE5WdUVxYWNJX1JBMGxPSzFDMGdQZjFTUi11RnFtV25uMGdxb2h6TUlTNF8yM1JKVDZUQ1haR0c5Snp2UEpEbVBXMGFzWlM2UWpkSVozSHc4TlBfcGpwYTRhUF9NU1VpN0xfdFZjUWs?oc=5",
+      "source": "마켓인",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-26T23:36:40Z"
+    },
+    {
+      "id": "02318e728d9d",
+      "title": "Beirut suspends all flights as protests block roads after Christmas pause",
       "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "feed": "bbc-world",
@@ -148,17 +379,6 @@
       "lang": "en",
       "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "publishedAt": "2026-12-26T23:03:13Z"
-    },
-    {
-      "id": "f44a8f0ee878",
-      "title": "성탄연휴 나토 상공에 러 드론·미사일 잇단 출몰…유럽 결집",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2UGc4VzlSREFycDYxMVBFeWVKZ2JlWVNkOHR0amhiVFVKajJNQTZ5LXFuX2NpZkpiQlRWZnp6STBseEZ4cTZmdU5LSVFMcDFTdzVJZkhmSjN4UDjSAWBBVV95cUxNT2E4eC1WQldwUkZpX001a1dqY21sU0lMejhmeTlvZXhtNTc1ZFFzYmZaMnIzUm9oNVpQWDRtUkVEUGZ6RHNINTVKTElrbXAwLTFGVHlzSnlyLW96NnJpeGQ?oc=5",
-      "source": "연합뉴스",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T22:57:11Z"
     },
     {
       "id": "0a9a2bdbdfed",
@@ -172,17 +392,6 @@
       "publishedAt": "2026-12-26T22:07:29Z"
     },
     {
-      "id": "697e400634f5",
-      "title": "중동전 뚫고 3.8% 성장·수출 1조달러…올해 韓 경제 '숫자는 최고, 지갑은 제자리'",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DeG80WnZsT3Y4aE53TEEzQ01sbXhUQ0owc2M1cTIwYmk0Z1FNNzhNck8xVER4M2k5Smlsc0xpZHRUR2lDRE1YS29lNjY1OUtydGpOMw?oc=5",
-      "source": "뉴스1",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T22:05:00Z"
-    },
-    {
       "id": "9b55a39443a6",
       "title": "핀란드, 미사일 격추 이어 러 수송기 영공 침범 의심…나토 동부 긴장 고조",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbnZobXRWb1lRWWpvZnUzcGppaGdKdmRQejFvRjlfQW5rMG5KUkNHbzlTYTlYcXVCLTFCNl9zczRLejBkMDVISjcyU2pXLUVrNkQzWDZTcU9IaUJ3MW5XRjdnM0FSSVE5ODhtVzRKY2Zwd0pxUHR4SlBVQ28tdURneWlB?oc=5",
@@ -194,54 +403,21 @@
       "publishedAt": "2026-12-26T22:02:00Z"
     },
     {
-      "id": "15f283b19d22",
-      "title": "미·중 무역갈등에 전 세계 희토류 경고등…‘탈중국 공급망’ 박차 가하는 자원업계",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sVUVLUjloVkJwTDdVcXY0Y1dyYV91NHdELTY3WDZZZ000blJLUHZnbTF5c2pOLWdBREZYXzBkcWlGQTFmdXBkOEFMVXU3WmJmVzhYWk50eDMzQdIBX0FVX3lxTFBndDNkSndtSVRWYW1zMllwRG5GR0JsWWFxMnBQLVhOTTlHWDg5MmtldlQwX2xLVEJaR1M5VEpkTnNraDQyZjkzaXJ5amFOdngweTFVVHNQZWwzdUZfdmNZ?oc=5",
-      "source": "경향신문",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T22:00:00Z"
-    },
-    {
-      "id": "302cff4f6404",
-      "title": "반도체 슈퍼사이클 덕 5년 만에 역전된 韓美 무역통계…트럼프 뿔났다",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15ZDFScWhaR1RuZk9uOEZ3Zlg1b1R5UGV6bUZkdEhUemFuVmMzVENLN1NMNktIWjlIWFRELVNpLUJodTVFVGowV19WRUJocnp0TkE?oc=5",
-      "source": "매일경제",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T21:19:41Z"
-    },
-    {
-      "id": "74cf5df21cff",
-      "title": "정유업계, 석유 최고가격제 손실보전 불복 움직임",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DZ1FWU3ZwYW1LQVdhRDhLWnAzMzZoMHBKcWJaRmt6cEx5ZFNQZWJjX0dVNDg2Wjk2RlphWUx2UXNac3YtRFUxVVF0ZE5rQ0wyQjJNM1dOU0d1Zw?oc=5",
-      "source": "경북매일",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T21:16:00Z"
-    },
-    {
-      "id": "81320d5c8889",
-      "title": "네타냐후 \"새 정부 북한·이란 같아\"…이스라엘 시위대·경찰 또 충돌",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtaFRQTmd5bk9fNHhUTmhobjBGbkhLbUhRUko4YlJRVGVhMl81Y0MwY0NyY3pmNzd3Q0loQjB0MFdlS3RHNWN5NnY4Nko3dHd5UDVtUlZ5ek5MUXgxVUxSd1RR?oc=5",
-      "source": "뉴스1",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T20:56:38Z"
-    },
-    {
-      "id": "3307f365a4e9",
-      "title": "[2027 경제전망] ② 반도체 호황 내년까지 간다…2028년은 갈림길",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tdUVsYnJXa1U4M1I4dk9LaXJZbUMyYWotSmtOVVc4RzREeGxrTzA2elZWa0d6NVoxWU5GUEgyUWljUThqYWV5eFZmSHZwSGVqY3JvdzdadkVITGc?oc=5",
+      "id": "16d223582eaa",
+      "title": "토스트 굽기 '알바생 이순채' 효과…이삭토스트 매출 71.5% 급증",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kSWV1MVJhdm8yNGtISTR4clIteDVsTTQ4SV9pbjZ0VEhCbnlmTzdrUHlzWjlneVoxbWh2em1KdmlZYkxwZGZlS0lGWUl6MHpPWUVBdVlaTll1aVHSAWBBVV95cUxPRGh2QmhVcmFkRjIteWVyYTI4bWJOb2h5RGxWb3FvX2ZUOVlETzFJLVZKa19qa0wzTkVvMWt5V2dnZTExcG5mcW5pdW5qUEZKX2hreFQ5SDZXY1dVYTJxaFI?oc=5",
       "source": "연합뉴스",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-26T21:31:00Z"
+    },
+    {
+      "id": "65f9ed84af54",
+      "title": "[2027 경제전망] ② 반도체 호황 내년까지 간다…2028년은 갈림길",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15Wm5ITkxwaXF4clNnNU9BTkFTbTNnU3M4amE2Qmd0U09MSU9yQ2NCOVp2dHdfVEoyb1lELU5lazg3X3ozY21jeXpZb1Q5UFdFWkE?oc=5",
+      "source": "매일경제 마켓",
       "feed": "gnews-kr-business",
       "category": "economy",
       "lang": "ko",
@@ -260,17 +436,6 @@
       "publishedAt": "2026-12-26T20:45:16Z"
     },
     {
-      "id": "37c897a8ba1b",
-      "title": "이스라엘군 \"헤즈볼라 고위 지휘관 타격…임박한 위협 제거\"",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14VVh1UVJSNkZwdTZnajRfX3AxZFhMM3JTZ1lHcXctUE0wUlRWWUtvRndMdlg1cUNMZ1M0V1pZcEh6aGk2SVYtb2VoTm1tYUlzcUJVcVU0YVNsX0JuQW5CRlpB?oc=5",
-      "source": "뉴스1",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T20:11:09Z"
-    },
-    {
       "id": "86653237a76c",
       "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
@@ -280,17 +445,6 @@
       "lang": "en",
       "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
       "publishedAt": "2026-12-26T19:03:59Z"
-    },
-    {
-      "id": "ca8f55982149",
-      "title": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5td1E3TkQ0ZFd2eUpNN3hfZFVIMU92bjdGMWZ0Y2N0NkFmc25BXzhZSFpkQnBFZXJ2OTdORDduNTB4OVhzb2E4dURNb0M4a1JaeS1wYVdreWw?oc=5",
-      "source": "세계일보",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T18:08:01Z"
     },
     {
       "id": "1dec0296049b",
@@ -304,26 +458,15 @@
       "publishedAt": "2026-12-26T16:48:08Z"
     },
     {
-      "id": "84a674959224",
+      "id": "2c8859fd96cb",
       "title": "성탄절 참변…브라질 요양원 화재로 최소 14명 사망",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Jd0dxdWVnT0hXVkFnbUJSWkljRHV2NHk2YllCb2NXcmVXVkprd09BcEFMN08xRnBuN0laYUpiaG9GNHR5R2VENzlGcUxoT3RHLWdMLV90V2VwVU3SAWBBVV95cUxNTXdWZkozZEFiR1ZqeHpBeTNwU1pZdHRmc0hnbWtaTTBhZHhpekZiUFVFOV90d3NkaDYxaWJwZmdFSzJrQVl0eWozUGQ0QUZ1SFc0RzZIM29aQ3czOURRRGw?oc=5",
-      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByTkFRNWNraVh3ckkySndlYXRfM3N3TlBncFkzc1hsUXRoQTgwaEJBSFQwRGYtZFVoR2dfU01LWk5KMC1KT3ZablNST1NWbU1keHZQakFaTFRrWXRGS1NhQW5jbnJqcDA?oc=5",
+      "source": "연합뉴스TV",
       "feed": "gnews-kr-world",
       "category": "international",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-26T16:40:58Z"
-    },
-    {
-      "id": "d5ea369460ca",
-      "title": "EU, 러시아산 LNG에 빗장…운반선 유럽 입항 서둘러",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03c19GUUtNRjZfb3JXWVRvd1V0a3IxV0oweXRvbExtWHNOazkyeWxvMi0xWjh2MG5mNU1FOU1QR2hUb3BMUHRkNlBQODZrVkFycFFhazdLTVJLM2Q0X05wWGh3?oc=5",
-      "source": "미주중앙일보",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T16:26:00Z"
+      "publishedAt": "2026-12-26T16:44:00Z"
     },
     {
       "id": "4119bf2c6217",
@@ -335,6 +478,17 @@
       "lang": "en",
       "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
       "publishedAt": "2026-12-26T16:14:23Z"
+    },
+    {
+      "id": "3f3f3251d7f5",
+      "title": "이라크 친이란 무장조직, 바그다드 주재 미 대사관 위협",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uZ0NHZVpzYkpoaC1YRm9WREJkUHMza3ZQNm9OaVM5UXFqOG9ZWnFLcnpHTmZSQ3JTM3M0RVJRbFFfTFh2bWRwOXhaYU05ZEp3bnpMczB1dXdsVXNWT2toVDdUc20tWmlHZ1o1a1hnbEhNSFpjVXfSAXZBVV95cUxOUmlGVV9LM2tpQTd4UFZpeVVBSkZSVjltTWVhcXIzOE91ZXB4bjlWckdtenhUanpDV2duOFlveGs3cWhNUFBHZXpxNEE1Zjk1NC05Y2NBb0thS3F1eGlBcUNaYk5kalZUVGRyel96VWtJQ0NGOENn?oc=5",
+      "source": "MBC 뉴스",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-26T16:02:27Z"
     },
     {
       "id": "7a3f26c2a660",
@@ -359,50 +513,6 @@
       "publishedAt": "2026-12-26T15:12:08Z"
     },
     {
-      "id": "b05c8337ab5f",
-      "title": "하시나 전 방글라데시 총리 귀국 예고…당국 경계 강화",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TZjZvbXVmX1RNYjhlUDUybHFfZHhSZ0lEQk8zV1J6emFuZ1pITHVicDloZy15bGlJZmxLd2ZocXlSQWdTUjkxOTVoY3U0SkJv0gFTQVVfeXFMTjJfOEdlSGtOOG5ocEVBeFZjZnRBcXEtcTlBcEhralI5XzFzYnYzUXNMTDctT0lkZ1VKeWMtbGlhTjlRbEFvcVhWOFNDb2hwOGZCSGs?oc=5",
-      "source": "VOA 한국어 홈페이지",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T14:35:28Z"
-    },
-    {
-      "id": "617091cb951e",
-      "title": "성탄 구호식량 받으려다 20명 압사‥나이지리아서 연이틀 참사",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91QjlxTUMtT1N1bkN1enAwclkzYnBHeFd3VDVQeUluVkVnODdwUjRQNDZndWY4cHlNT3hxU0prVnVVZmg5cnluT3NZVURFZkl0TkpHUGRseTlvcEZmMGNrcmxTMmloY3phSDN4Tjk1Q0otRng2bHfSAXZBVV95cUxQMkdWWndzVXo3U2FZQUZNVnk4dGM3LXdpVnNHMDdXWk5WXzNFRTVEdXcyNWZiWHliMGh5eTRzTjk3N1g5c0ZuQ2oxWXdEX29oX2p4UXlxY2J5alNKTVgxLXpVLU9LYnNyZjJhRFozVldocEUtZDZ3?oc=5",
-      "source": "MBC 뉴스",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T14:33:06Z"
-    },
-    {
-      "id": "a2dfff89c807",
-      "title": "이스라엘 가자지구 공격으로 4명 사망…예멘서도 공습으로 인명 피해",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlTWE4bGNfdlZNcDk1UnRTbGdQQkdTbHNQdTI0X0d3T0VqOHRHYVgyYjNSRUxxaXU0ZHFJQkR3R0pXOW5GRFRqelVybmw5VGs10gFTQVVfeXFMUE9vMl9qOWNjdDU0SDZRS3ZnY0FqazlRdTBQVF8yblNkai1raENseF9faFdISkNIV2JSbzc1SmVGRi1IMlpnTzJlR1M5aWFpWEtFME0?oc=5",
-      "source": "VOA 한국어 홈페이지",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T14:27:51Z"
-    },
-    {
-      "id": "8de5a1305cd4",
-      "title": "러시아, 성탄절 휴전 끝나자 우크라 공격…\"북한산 미사일 사용\"",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NOEc2SUJNaVN3dXVTQjNHTVl4Q0g4VENkUnpqZUJ5dVlPcmpBcTN4V0todE1JdW83Y09zX3ExaVVXNVR1ZVJfYkRQb2wtYVg5X2c?oc=5",
-      "source": "노컷뉴스",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T14:14:12Z"
-    },
-    {
       "id": "72669bec3455",
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -414,6 +524,17 @@
       "publishedAt": "2026-12-26T13:05:14Z"
     },
     {
+      "id": "40ad6de4698f",
+      "title": "철거하고 또 철거해도…중국·미얀마·태국, 보이스피싱 용의자 478명 체포",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lMUx5eUpWNGo5Um1HTnBWYmJoRWdGS3B4bXNOem5qeVNQcVR6MkhCck9rNjMwd2hpeUJ3LW8zSkNaMkZRelZnOUpXa2p1TGtrUExsQ3A1UmZaOF9aX3BlSVFTZ1NZUQ?oc=5",
+      "source": "KBS 뉴스",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-26T12:18:00Z"
+    },
+    {
       "id": "1aaf3012f6cf",
       "title": "At least 14 elderly people killed in retirement home fire in Brazil",
       "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
@@ -423,50 +544,6 @@
       "lang": "en",
       "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
       "publishedAt": "2026-12-26T12:10:29Z"
-    },
-    {
-      "id": "70e5f2fbb3a9",
-      "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHS2hXbGctb29zR2FEQjF2S2dkSTVJdzJOdTE1dlB3ZmM4bmNRYXV3WDJzMk11M2tfVEZnVTR2ZFhKeEFmc28yVEg0WTB1OWlVMVhDRXd5SlNLanZkYlc3ZFNWcnVPUzg5WFE?oc=5",
-      "source": "AI타임스",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T11:12:05Z"
-    },
-    {
-      "id": "dbab5a87cdbc",
-      "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pejFHelRlbDcxSTY5SGRQaVJ3YU9UZDJzNUQ3c0xBRE9qX1pGUldvVlhVdS0yWm9qVXlkdm5NNlBrVDhRMmdKNlp3b3JrOUcyNnRkbEdEd0otdw?oc=5",
-      "source": "한국경제",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T09:49:35Z"
-    },
-    {
-      "id": "dc18a9e7a39f",
-      "title": "호떡·핫도그·고구마, 안 비싸진 게 없네…추운 겨울, 간식 물가는 ‘후끈’",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2V19NbHdBTTVmRWowS05IejB3ejQzUjRrN1c0Z2VzUlFna21vbVRTNkNUa19hT2JaNVVoeTdaelQ1bUM5R3UtZjFBQWNXT3NK?oc=5",
-      "source": "문화일보",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T07:35:00Z"
-    },
-    {
-      "id": "8731cee79514",
-      "title": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLYkpNR1YtLTg0b1NyaFZFX3dRRUhGMFQyUTcxLXoxQkdtUjFOMzAyRkZCdUhoQ3Fod28xNG9WV1BCWERUaEdEajFRMFZzMUU4NkczazVIQmdPcnV2MVNfQTE3S05GRTZuMTJYRnB4RU1hRVE?oc=5",
-      "source": "마켓인",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T07:08:44Z"
     },
     {
       "id": "8c3393b768f0",
@@ -513,17 +590,6 @@
       "publishedAt": "2026-12-26T02:54:00Z"
     },
     {
-      "id": "36c0bc6c6afa",
-      "title": "김정은, 백두산 배경으로 여성 간부들과 기념촬영",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wZ2ltRkZXR2prNmJWbnN4bkJOeFVyVlFoX2VvTXFHb214YXk5TmlzVUNxWjdwWkpBUF9VWUdvblFxc1hBVGRVQTVVNXcweHBtNnpEX2R0NTBTQ0pTTmNxS9IBYEFVX3lxTE0wZ2ltRkZXR2prNmJWbnN4bkJOeFVyVlFoX2VvTXFHb214YXk5TmlzVUNxWjdwWkpBUF9VWUdvblFxc1hBVGRVQTVVNXcweHBtNnpEX2R0NTBTQ0pTTmNxSw?oc=5",
-      "source": "연합뉴스",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-26T02:19:14Z"
-    },
-    {
       "id": "376f5cd4ee1f",
       "title": "Love Is Blind South Africa fuels debate over paying bride prices",
       "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
@@ -535,17 +601,6 @@
       "publishedAt": "2026-12-26T00:02:20Z"
     },
     {
-      "id": "7515e25d2aff",
-      "title": "한화證 \"자사주 매입 \\한도 풀어도 신규공시 제자리…내년초 소각 주목\"",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwTkViZnpYRTZqWmUxVjVONWYtQ3ZBSXZTVFNUUGpYQVkzTV9mcFVPVmlfdDB1ZUg0Sm4tZ2lBRENia2E5TUY0c0ktVE5sYk9NWEIyci0yems1Sk5RNmU0amNuTnktOWMwUUdsbEVQSGtGdw?oc=5",
-      "source": "KB Think",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-25T23:00:18Z"
-    },
-    {
       "id": "10b85f8c4f3a",
       "title": "Bruce Willis' wife calls for US dementia registry",
       "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
@@ -555,61 +610,6 @@
       "lang": "en",
       "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
       "publishedAt": "2026-12-25T21:01:04Z"
-    },
-    {
-      "id": "3d1df3fbc920",
-      "title": "\"SK 주식도 분할\"...'가문 후광' 아닌 '기여도'가 결정",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EQ1pqalV6YzBmcG04Wlo3RnJDZFUxNWxsSEFoWG1saUxKSl9XTkNsWkJCdjk1N0JHM0JOaXp3RE5JbURYaUsyREhlOWpFMUlTYXFFUUFQb2RGcmQwYnc?oc=5",
-      "source": "YTN",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-25T20:43:00Z"
-    },
-    {
-      "id": "aa6cec9ae0e6",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "feed": "bbc-world",
-      "category": "international",
-      "lang": "en",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "publishedAt": "2026-12-25T19:26:38Z"
-    },
-    {
-      "id": "7c3b4e44d171",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "feed": "bbc-world",
-      "category": "international",
-      "lang": "en",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "publishedAt": "2026-12-25T17:42:42Z"
-    },
-    {
-      "id": "8c705e6e429c",
-      "title": "남반구 브라질·아르헨, 체감온도 40도 넘는 폭염 속 성탄절",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QU1RKbGU5T0ZrMTRObkxEdUFZSjlLTENwWXk4UmpKRGU4ejlvUmhkOTlRU29wWDFzZW5Sazk4VkdfQm81OERuT1FoZExlWno5dXlCanl5bE1OeUnSAWBBVV95cUxPaHFXb2VJc2pWYnlnR2pKT05vOHNURUdXQUdfb2IzaHpvZFFmTlk4TG9KWWxtSEtfTUtLZHc0amRyZnNicWJDSEt4dmdCM1NoQ09yWHYwYlVXaEZSTkVYNkE?oc=5",
-      "source": "연합뉴스",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-25T16:51:31Z"
-    },
-    {
-      "id": "c41ae6d95a70",
-      "title": "명품백 좋아하던 아내, 차라리 금 산다…배짱 장사의 대가는 ‘-525조원’",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5saG5ndUlDeXlhRVItbVZMbDlvQzBFMEs1aUF2dEtBbUF0YnJIV1FBMTltLXVwenlXR09VZ3JfdTZMMEZKTFpxaWlNMFMwZWZTeDBobA?oc=5",
-      "source": "매일경제",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-25T08:10:42Z"
     },
     {
       "id": "726633f5d5de",
