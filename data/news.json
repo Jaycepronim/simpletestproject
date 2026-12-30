@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T17:50:34.519482Z",
-  "totalCount": 72,
+  "updatedAt": "2026-12-30T23:16:23.091212Z",
+  "totalCount": 71,
   "feeds": [
     {
       "id": "gnews-kr-world",
@@ -12,7 +12,7 @@
       "id": "gnews-kr-business",
       "name": "Google 뉴스 (경제)",
       "ok": true,
-      "count": 18
+      "count": 17
     },
     {
       "id": "bbc-world",
@@ -29,6 +29,204 @@
   ],
   "items": [
     {
+      "id": "700f9225f7aa",
+      "title": "트럼프, 이란 재공습 여부 저울질···국가안보팀과 회의 예정",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GTU9XbUdPNk9pSGt2d1c0Z3Rsa0ZfX1pnd0NYaDc1UURhQ0NBV2UzWEJRTTBxTy01ZDZkUEVpQi1JSFNZUXlNWGZWMDl3bVZUM3piZkxkMjJPQdIBX0FVX3lxTE9qbEpGZ1dHNEd4emJBWGlTZ1k2TUh2eHdsb2FkeHc1a1FIUzVLMmVrbXpFWkxkRDdnUnk0YXdmOVBZMzZTS3NMY1FVM3VMQWFZdjVGU2pWRi0tSXp1bVJR?oc=5",
+      "source": "경향신문",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T22:18:00Z"
+    },
+    {
+      "id": "2fd89a1986fb",
+      "title": "김정은, 푸틴에 새해 축전…“모든 지원 제공 결심 확고부동”",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CWGZjVnpZQVRsSHpTQld3WlZWYkVHcUE3U0JqSy1NeWd5VzVkaThMM0dqbE9nR1lpcEtpSG1BdmF3MDFSNTQ2QkVaTHp4YkRIUk5QcWl3OFNSUXZSTjFiWUVnMGRlT3p5T0Q2SXR0NV9iOE4wZ2VJ0gFmQVVfeXFMUHJheEFCMmxsNUFCRVd3czZsOUVKUHhpYUk3LWhwUEM5VEE1MkJyY25yTld3LVlfNWM0U1hjWFE3MUNmbTNDMGRUMU5OQnFtTXlGSGNzV2NxN3RMeGZFd2VxVjRlX0Zn?oc=5",
+      "source": "동아일보",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T22:14:44Z"
+    },
+    {
+      "id": "f00237be21d6",
+      "title": "미 중남미·카리브 동맹국 대다수, 루비오의 ‘민주 쿠바’ 촉구 지지",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12TFJ3a3M0Rl81VFJqVWJia1NZQ0ZxSWhaM3hqNVpYQVlDMDU4VGo4cUJWdHpiajN5VTFScDF2bjc0M2JlcFZsX1lzN0pfRnBmQjJDM2VoZy1LckJTTmZCTmN1d1dDbWRhdGNoa0JIejh3RTNVY1VfNUFmUdIBfkFVX3lxTE44a3VPNE9Ob2F6T3hrZFBGR0VNWGlwVXdhRGVKbC1ac3VPNkhROWpBZnlZYTRnQTJfSm1uWmhmVjQyQzlHZkVveUtlRzU4SC1EM3IxS3JzWW9LVXFCZ3RhbnB5VVlQVlJyTW1OQU41Z25vTF9mSTREdmlvMll6QQ?oc=5",
+      "source": "VOA 한국어 홈페이지",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T21:14:05Z"
+    },
+    {
+      "id": "636d84b77939",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "feed": "bbc-world",
+      "category": "international",
+      "lang": "en",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "publishedAt": "2026-12-30T21:03:27Z"
+    },
+    {
+      "id": "e5283062dd5b",
+      "title": "8명 숨진 독일 주택 붕괴, 알고 보니 방화…50대 입주민 살인 영장",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORXJGcTBjLUM3NC1tSkY2amJ6WVZET3pSckcyWXJEeC1RMkFJUkJSMmVUTzJ0U1R3ajZIVnBjdTJaY2xwWnNURGRUTU83M0hTNExTd1AwUURrdVhLX0FjRW5CZlJWTURFcG03X3ZYTVIzVGpjSENxQnNIVzE4UWw4UkJn?oc=5",
+      "source": "한겨레",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T21:02:00Z"
+    },
+    {
+      "id": "78bfc19ff7da",
+      "title": "국토부, 개발·보전 적합성 분석하는 토지적성평가 통합시스템 내년부터 운영",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0dEc0dmNE1nOGxXYUJsU2JkclBzTFF1cDNKT1RHWHJLcXBaRnBqSllQOUlLREp5MkdkQ19UUVVpdmFqWkotcGJ0ZHJyU2tpcW82ZEp1Y0Y0MTE0VHVEX0ItVEhYeDg0MlE2SXp2eWlRSU5GX0VTUENhbGNVMzFIb3hDNTZ6dHdqeElaY2RwTnd5QUpYNU1icA?oc=5",
+      "source": "Chosunbiz",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T21:00:00Z"
+    },
+    {
+      "id": "5be130a80363",
+      "title": "트럼프-푸틴 통화…\"1월 우크라 평화협상 재개\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBual82Mm5XSEh0NWt3TXJLRHZnMmVQNkhLVTVPdXFackg4X2EyOVYzRXliNkRUV3BnbW1zRUxPOFdZQjVkS2I1UFQtcHFhZVViaFVvWDBNZk1xN0hhVFZOSlZUMUNvazg?oc=5",
+      "source": "연합뉴스TV",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T20:40:00Z"
+    },
+    {
+      "id": "cd59619750da",
+      "title": "뉴욕증시 장 초반 보합권…FOMC 의사록 대기",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xOFN0cVZwYzJsYU1vREdxQ3VLWmRkd0RPSmMtQmJJRGZiZDVMcF9oZGFXQ2w5Wk1vZXhkaHNKWmcwOUZabkZMbURweDk0VmxzTlNvS2l1d1U2Zw?oc=5",
+      "source": "경북매일",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T20:28:00Z"
+    },
+    {
+      "id": "2b46ea3f807d",
+      "title": "이스라엘군 \"레바논 북부서 버스 공습‥헤즈볼라 무기 운송\"",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YczB5ZEZjMDBaSHN0U2VfbUlidWljX3U2SDBzQ3pUbk5VRkRGUjdLQjNLc2dzZ3hrVlZwdkFOUEpXeU0weWFaamhQbFhYOFZ1X2h1SEZzMUtlZnZENWFRNlEtcFJLZWJNNThXcHl0Zmwwd0NiUnfSAXZBVV95cUxOOFVPNndTd3R5VEhiOFJOM19EXzlRa1lhM0tfS2o1R2RJUHlnR3dod0M5OWVVeTRrX0VVc3VwWGU5TDBfZGktVXdaczJGeFhuNGJSY2loakNuVHB1ZzZpNU53cmpEbHJTWmdlSmhtbGNCNmNYaElR?oc=5",
+      "source": "MBC 뉴스",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T20:15:12Z"
+    },
+    {
+      "id": "66776f70a503",
+      "title": "미 전쟁부 “중국 군사력 강화·작전 확대, 역내 위기 가능성 높여”",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jSTIzZTA4UEJad18yYmtLX2VLNkdlbUNQelc2S29ZSFRDNjJ2SjBHN29iNnpla1I1bkxQU3dIb2k0YjV2cWdLNmhfUHZwSnBJYW1sNmpMcnY3YkNTS2lMR3Z4MGtldHd10gFrQVVfeXFMTkxFRzJXX3p0bXRqYWU5cUdXZ3dGOXJfUFVnQ2JwS0xwMTFsQmVUWENJdVNGbW5XcTlQaHNOYWN4S3g0MkhEQ3lLOERUTTIyZTJLeWJ6UWZxMjVEamlYbTdNdENackxrX3JFMDA?oc=5",
+      "source": "VOA 한국어 홈페이지",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T19:40:34Z"
+    },
+    {
+      "id": "4c425cc85d1b",
+      "title": "나토 협박하고 방공망 정보도 취득… 핀란드 미사일 침범 사과한 푸틴의 속내",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jUFJGRDVtR3BLQl9QNnRzdEdQNVQxeWVSMEZCNDRuYWRLekRETG9WdjduTFBLNGozeE04V0hsMHZkUVJqSUVkVzdSbXBqTnMyLUV4cmFCbGppSkl0LUlUd3o5OGYtcHJRTm9RM3JB0gFzQVVfeXFMTkgyR3NiVFZYOVlfV3lQdm43ai0yN0MydjIzcDZsMVRLMUFGcFhCY0V0X3o5aWFLU0ZrZC1FRHhsVVRuYUlwclVRVUdiYlZZVUdSdGZoNjExZ1VGcEhXUjNoaEV0bXdTNmI5d2lnMDhTcG5Pdw?oc=5",
+      "source": "한국일보",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T19:30:00Z"
+    },
+    {
+      "id": "38c9829995cc",
+      "title": "다시 불붙은 홍해… 후티, 사우디 시설 3곳 공습",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kNWJEc0o0VHp1NHVUUm1YTm1Weklsb0g4WktGdE1ZQUxYb1VMbFFvTFQyQjl1VVZyUm5NeWQwdmZOVUhHWFZmLWRrb05NYUVta0tsMDRuWklHWklwbDNETEN6RE9DeUh2MU5zOG9KUkM5ODDSAWZBVV95cUxQV1c1MnQyUThsYjVhQl9sbW5YRjdiQTZhaUZhNXpvNTBNcjQ5VTVVZk9wRjNzc0daeW9kQ2J4YXhUTFZXOU5lZ19kTlk2cUhaT09kSjFhd1Y0TlZ5bTVDTXZZZmxxSWc?oc=5",
+      "source": "동아일보",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T19:30:00Z"
+    },
+    {
+      "id": "6e7a30152ab2",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "feed": "bbc-world",
+      "category": "international",
+      "lang": "en",
+      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "publishedAt": "2026-12-30T19:17:46Z"
+    },
+    {
+      "id": "416e2a7465c0",
+      "title": "'태릉CC' 세계유산영향 평가 완료… 6800가구 개발 본궤도",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LSUJzbHB0S29vbmR2c05QUWp6d3NORlFic0Vudncyd3BLVEtIX2pyWXV4cExsaFJDMVpESi05TjZDckVkQVBmN3hJQ2VCa0d6c0V1ZXhleHJqM2QwYzFhb2U1dTBoOVMzb3fSAW9BVV95cUxNX19FMU1OYU9RTS1tYjItRXpKS01Ydk5WSW0tTnJsbFpaR2pTYTRxY2xQdFk4WjNxSG9XSEZ6M1BHWmYxeElwMVZlaExRSThDRXJoMHNVTTB2dWFRUVdwNFNITFlWVnRVeGlsVEJabTA?oc=5",
+      "source": "머니투데이",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T19:00:00Z"
+    },
+    {
+      "id": "93b6385f1f26",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "feed": "bbc-world",
+      "category": "international",
+      "lang": "en",
+      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "publishedAt": "2026-12-30T18:49:24Z"
+    },
+    {
+      "id": "aed15cc7b805",
+      "title": "소매판매 두 달째 감소...\"고물가·고금리, 소비심리 위축\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yVEYxRjlnUHNZVndGcFcxVzBrdmdDdkZjM1kzTkIxbWRfOVdheFVGdlNfdmlDSGNlUDhNNDh5SzYtRzFjMlFTMW5xMUU4SDlOXzRieXVTNWZva09QSWc?oc=5",
+      "source": "YTN",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T18:34:00Z"
+    },
+    {
+      "id": "6b4fea551655",
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "feed": "bbc-world",
+      "category": "international",
+      "lang": "en",
+      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "publishedAt": "2026-12-30T18:09:22Z"
+    },
+    {
+      "id": "b35d2cf1fccd",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "feed": "bbc-world",
+      "category": "international",
+      "lang": "en",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "publishedAt": "2026-12-30T18:02:06Z"
+    },
+    {
       "id": "93ed8f7462ca",
       "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
       "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
@@ -40,48 +238,15 @@
       "publishedAt": "2026-12-30T17:50:01Z"
     },
     {
-      "id": "f5ec43826f87",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "feed": "bbc-world",
-      "category": "international",
-      "lang": "en",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "publishedAt": "2026-12-30T17:46:28Z"
-    },
-    {
-      "id": "cc713ee44ca6",
-      "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "feed": "bbc-world",
-      "category": "international",
-      "lang": "en",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "publishedAt": "2026-12-30T17:35:51Z"
-    },
-    {
-      "id": "b35d2cf1fccd",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "feed": "bbc-world",
-      "category": "international",
-      "lang": "en",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "publishedAt": "2026-12-30T17:04:41Z"
-    },
-    {
-      "id": "39d8728f6c63",
-      "title": "쿠바 공습에 '전쟁권한' 공방…\"의회 승인\" vs \"대통령 권한\"",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4taHdrd3M1NmVoQ1NQTFJjMDFIS0VIdGdfU3duNFF6OXU5Z3E3QVJWRUNvci1DUUFjSkUxNVVvWGJJcU5XeWx0UW9WRTN3Wm9TcG5Mdm5lWEtRNzRfSnlVUkFDdjlFMkxjYnZ2SFN6cjhweVlEOFV1Q2Yyb0NLZ9IBgAFBVV95cUxOQTVhalN0X1BXd1ZxLUZRU0tmLVF6ZF9CNVMzQk16R1E4Wm9LN1Y3bExJekNDVXMxeFRUUWZJblRQQXZhOUlBMUtzbWQ0U3pGNngwS0hnU2EyQ1A0a19ZMFVPdTZ1clpxV2RrTFBrT2Z6OWNGMzV3a3NNakRaTllJaA?oc=5",
-      "source": "VOA 한국어 홈페이지",
+      "id": "1e9a61606f0d",
+      "title": "후속대응 계획 없이 일단 공습…트럼프의 '쿠바 진퇴양난'",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90b2Y0NFh4ZTllY3hiQ0NOM0FNXzgtOGpqVndxbHEyUi1vaFBHZDRIQ0luZ3Qxa0JOWWhQMEZfZVRQbUVodzRQRnZMNjVTNFZ4YmN4YzRzUjVDN3fSAWBBVV95cUxPV2w1clpFTUdSaUFWdzhUVGRvbXRSVC1Zb09CQ21tSmtRRFlESDU2WmlkZUlMTkJXMHFrZ3JBYXBtZi1uZWo2UVNEUGNtSnpUNklMUklndVE2YV9JeWVCVTY?oc=5",
+      "source": "연합뉴스",
       "feed": "gnews-kr-world",
       "category": "international",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-30T16:58:31Z"
+      "publishedAt": "2026-12-30T16:42:38Z"
     },
     {
       "id": "373ef27cca88",
@@ -95,6 +260,17 @@
       "publishedAt": "2026-12-30T16:27:31Z"
     },
     {
+      "id": "81cf9996f7b3",
+      "title": "프랑스 총리, AI발 해킹 경고…\"전례 없는 사이버공격 물결\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sQlVXWGxhRURRYi1oRjd0Z1hmdHhZaWhrNEJ4bTg0cDZUcFFOZ3UzRlFQeXduaDUxQjJGN094T3RiQUE0YTZGZEVzdFluWFBvaktxZGp4dmVlWWPSAWBBVV95cUxPZFg0Zk5tdkluSXRBRzdRMEhERkZScDIzVnFadXlSV1lIY1ZwbXdFRlhsc3h0YUFYd2tjNEg4czlnZWphaU9ITmlxVEZMSHpoNzBfaXFvelFOdE5laXNxYjI?oc=5",
+      "source": "연합뉴스",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T16:22:03Z"
+    },
+    {
       "id": "2c047db13cbd",
       "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
       "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
@@ -106,15 +282,15 @@
       "publishedAt": "2026-12-30T16:12:12Z"
     },
     {
-      "id": "0eb3d42d7248",
-      "title": "美국방부 \"中, 서해에 핵잠 기지 구축…미국 본토 표적지 늘어\"(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpakxTY0lWNmhZT21faDNIanJLdEF2X3gyRmVwc2V3ZkdBSm5sVElLamQ3UnRwb05XX25IWHVtUHdlQTBNVmhzVGU3Wm1CT0dwaUtILVRZREhmMW_SAWBBVV95cUxONEozUC1IU01rM0NrM20zcjNEcGx2Rng3WC1lVi1heFBlLWxFbW5PcU1KLUZfaVc4QWpqZW1ZVkdoV01Yb3RZSkZ2akVZTlZha3cwMXV3bHdmR19fQU9JN2w?oc=5",
-      "source": "연합뉴스",
-      "feed": "gnews-kr-world",
-      "category": "international",
+      "id": "7c4a3ad22fdf",
+      "title": "수조 들인 구글 AI ‘설계도’... 해커가 탈취, 中·러로 가나",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1ZzMm1rbkNpTWE2V0lGaUdvUmI4VDhoM2taZFBabmt6YXluWVowUWlOZzBwUE84QjJ3NVBROFF1SGstQnNKUGVzTGVxNDRyUjlZa1RDWDVDTzBzYnNSZFZDNlRpLUVFbk1BZnhLclgtTnF0WjNLR21VcW9LdjVzMGNnTQ?oc=5",
+      "source": "조선일보",
+      "feed": "gnews-kr-business",
+      "category": "economy",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-30T15:44:44Z"
+      "publishedAt": "2026-12-30T15:57:00Z"
     },
     {
       "id": "6fcba8e69a4c",
@@ -150,37 +326,26 @@
       "publishedAt": "2026-12-30T15:32:19Z"
     },
     {
-      "id": "7284cfa4bcb2",
-      "title": "트럼프 \"푸틴과 포로교환 논의‥종전 원한다는 강한 느낌 받아\"",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XalV1dDlzVzlyejhVcXRZWk5icUcyX0huSTdxQ3VPZDFyd3o0Ym5GUzRUYVlSM2YwTXBUMEswZXdwRHdLRlRjSWFmWVp3cTdqVzVVdEpwX3UxcUVJdVZRMmVYc2V0Tl9hSU1yREdLUzV4Z2NsUnfSAXZBVV95cUxPWWI2aUUtRWVKWHh5RXNpODZnSTh6TVhYYmhjTl9SSGV1cHpybHJ0UmR1NHdmQ2RxMUFjSkxuYWtRbHBTQi1KZHJNUzBpa0RKbGpTakF5RVdiUTZkRmFvQTNYdnVWUkdfcU53Q2xuWE51Q1FDTWNB?oc=5",
+      "id": "34b491f4a121",
+      "title": "\"한은·KIC 지방 이전… 동북아 금융허브 꿈 접나\"",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajB0SGxFQ0RFbDVRWXFvYWdHNzlSSlIxU3dLQUFiZExPdzZDUGNQYlMwMklZbEwzNlkzU1VRenpsTVFuckU5WlZ3NnN1czlkZ2dPaE1CX1ZXLU9sc1dsUHdFeTZBM2pNMGFYQUtHYUM5MW1JOEpUcUp4THVLY3dxWHByaE5vMkRDSzU4a193?oc=5",
+      "source": "조선일보",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T15:32:00Z"
+    },
+    {
+      "id": "fb4afeae5d40",
+      "title": "러, 새해 휴전 직전 우크라 공습‥젤렌스키 \"北 미사일도 사용\"",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92SE9iSjNCSmFrOEprNjVLMFhDSHFrTldKRTN4OU1IX0V3WVQwUjhXWlRCNXpnb1FhUTdiLUk1alYwVmlVTXlxRGYySHRtdTdYZk51c0ZOSVczLUNtZzBHcVZ3dVpiSXEzWFV3d3ZjbmJTOExsdkHSAXZBVV95cUxPQzVYZUlYX0phc1hfdjJHNGdoNVg3Vl82bm95VjN0QkR3aVJKZUNYbDFwVmRqMmNPOG5DTElWZldMZzd5YUpFR0lrQnRCWk9qbFFsUURCVTF6Q1NGeXlmYjJfVlYwVlYxS2xYSGdZcVNHOUFZLWF3?oc=5",
       "source": "MBC 뉴스",
       "feed": "gnews-kr-world",
       "category": "international",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-30T14:55:19Z"
-    },
-    {
-      "id": "1de5c31629fb",
-      "title": "\"이득은 없고 고통만 가중\"...태릉CC 주택 공급 발표에 '싸늘'",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QOVQycmdoaGRlbEhqZDdQdTJweExYekFhSU9iTHUyZWU1YzZuM2FEUzBGTDZBSGhES2RBYVM5Y2UzY29hS2txUGwzX2ZqMnRtSzhDX0d6Y1ROUUUxQkE?oc=5",
-      "source": "YTN",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T14:31:00Z"
-    },
-    {
-      "id": "23551955d4bd",
-      "title": "러, 새해 휴전 직전 우크라 공습…젤렌스키 \"北 미사일도 사용\"(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11LUZfWFFVRVRUT3ZackJOeFBzNTl2eVA2ek1zTktZeXhkWjZ0LUZXTWxZbDJ6Ukh6THk2M29GT1RIZjZyNHh4MHFXQnY5a3hLTWJzRFFhZHplZXPSAWBBVV95cUxPdE5Gdmdja05rVG9XT1VWR1J2eHRrTnpyamg2eGtWdHhpbzh3Vk4wNTZOZzNabE1TRWxhSHdjNW84eWNKOHdJRUJVWDYtRHJUTXVjUU5TbDhKREozUnlHNHI?oc=5",
-      "source": "연합뉴스",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T13:49:34Z"
+      "publishedAt": "2026-12-30T14:23:00Z"
     },
     {
       "id": "370d5e125695",
@@ -194,15 +359,26 @@
       "publishedAt": "2026-12-30T12:51:21Z"
     },
     {
-      "id": "a37b071dfb60",
-      "title": "2026년을 빛낸 삼성디스플레이의 혁신 기술 6",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zNkY0ZnRnMXYzeWs4VTNHNW5ydEFNNHA3R1JCbm1xRkx5ZEdJSVg5ZktCRmhPTWtyTHl0S0NTZXE0XzBSa0RhTmFnSFd0QQ?oc=5",
-      "source": "삼성디스플레이 뉴스룸",
+      "id": "d5d036e89515",
+      "title": "튀르키예 \"러시아제 S-400 국외반출 완료\"…F-35 도입 길 열리나(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIYlhHNWhXV2NpNHJjeGZua1RIYW5GTTIyVkF1LW1kMEFqLXVIMGR2LWl1dk8ySXpLYmw0Uk12QmtzUVVkaHlwUU83T1h6UXNFeTZFdW52S0tSSTjSAWBBVV95cUxPOGNrZTVRay1PbzUwckgwY3dTNjV0ZHM1X1p5ZGp6TkJTQXRESzFRaG1PVE5aS3lhNG1HM2lzZHpGdEtSd1FLZ1ZxNDNRZHd3cnBPOTFwY2I0Qm42dTRxSW4?oc=5",
+      "source": "연합뉴스",
+      "feed": "gnews-kr-world",
+      "category": "international",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-30T12:48:23Z"
+    },
+    {
+      "id": "9a88cb3fe598",
+      "title": "반도체 호황에 1조弗 시대 열었지만…中企엔 낙수효과 '미미'",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1JtckpFREMxNXNTd1JkTXFSSEYwT1k0TGw2Q056ZHJsX3NiSlY0TTlTRDFoV2tReVh3YW96bEtack5ubUtJU2RWTmhpMW53eVZHWXUyYmpiemhHd3JYa2VOYXl2WGF2NW5QUW8tYjB0eTRLX0xtVzZIMlRMZktaMVp0LTY3M1ViTnJOZVZGQ1BOZEpGRW5RNFJOeUlKQk0xLTNVMDkwLTgyRFZham5pYnVoUjdxdC14czNmQUEwU2tOc1hqVmxsNjFxbEZGSGJka1ZPbkl3?oc=5",
+      "source": "한국무역협회-KITA.NET",
       "feed": "gnews-kr-business",
       "category": "economy",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-30T12:38:24Z"
+      "publishedAt": "2026-12-30T12:25:23Z"
     },
     {
       "id": "28307fbe7cbd",
@@ -238,37 +414,15 @@
       "publishedAt": "2026-12-30T11:30:30Z"
     },
     {
-      "id": "c410e71a0f0a",
-      "title": "네타냐후, 또 관저서 버틴다…현직 이스라엘 총리는 호텔 신세",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONE5mVGV1bzRhTFZmS2tnbVpORDZkMS1PSV9LMFIwaVFCOGN1SnZUVkhlN1lGeGcycmU0WEphV2RLVUpVc2xkR3JZemZJTGZHV29KYUNMQ0wzZmNpLU41Wi1rai1FanhDYVA0b09yVHhjYUtueFdiSnk5WnY4ZG9QZjRR?oc=5",
-      "source": "한겨레",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T11:20:00Z"
-    },
-    {
-      "id": "e3564616efd6",
-      "title": "‘유상증자 계획 은폐 의혹’ 최윤범 고려아연 회장 등 5명 불기소",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90SWwyZUZFWl85bEdOSHotVFhHM0szNjR1V3c3d2pUNGZ6TDFSRmUyZHRWcG9FRm51U2t3UllnTEZfWnl0YXNWN0c1NHZPVkJIZVRyalZDUE81TXM?oc=5",
-      "source": "KBS 뉴스",
+      "id": "f29b381388d6",
+      "title": "[기고]글로벌 AI 시대, ‘모두의 AI’가 필요한 이유",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oVDNWd3YyMlFYVFFDdnZUcWJiR0lTcm0wUUN0NF9nU1ByTmZFRmpUYlBaQTV2ZzZBXzVSVGF5cFRaX0lIeHd0Z25UZzF0aUpYaURrMzVwZHRFZ9IBX0FVX3lxTFAzVVN1Wl9GQms2VlFkdVR1U0p3dHhFQUJaVEJiYWoxbXJER1Z4dXFSX0pDMFozMWpyNC13cXgwZ2w0VFJ1R21fTjA2UkZzbkQxeDkyb2VJbWE0Mm1WN01R?oc=5",
+      "source": "경향신문",
       "feed": "gnews-kr-business",
       "category": "economy",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-30T11:01:00Z"
-    },
-    {
-      "id": "a452ce6c25f3",
-      "title": "[속보] 러, 김정은 '우크라전 군사지원' 약속에 \"北과 관계 발전 매우 중시\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UcjZCVDdFSjZPODhyUnBYc2hWN0xZT29hRnB3bFNFWi10MmtaRElGQzBBZUN3aG1EaGdjZmY3TFpUdUFBZHV6QkJzLTN6SFRyeHZKVGEzZV81UQ?oc=5",
-      "source": "한국경제",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T10:54:00Z"
+      "publishedAt": "2026-12-30T11:04:00Z"
     },
     {
       "id": "4c98a0a003b8",
@@ -293,17 +447,6 @@
       "publishedAt": "2026-12-30T10:28:38Z"
     },
     {
-      "id": "b51fc4ff74d2",
-      "title": "튀르키예 \"러 S-400 방공시스템 국외로 반출\"… 미 F-35 전투기 도입 궤도에 오를까",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93bl9HSjFSb1l6SE1KamUxZloxSmxDdk0zdzd3LXJqWEk1ekJMVGh4R01kSmpSS1FvUzBBSlgtSDl3WXIyQ2hfLWU3aTk5RElmLS1zS2pOVmRHdGRp?oc=5",
-      "source": "뉴스핌",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T10:15:00Z"
-    },
-    {
       "id": "ae8a2b19f36a",
       "title": "[채권-마감] 연말 한산한 장세 속 外人 순매수…국고 10년 0.7bp↓",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9waDZXZ2x4eXZ1U1g5cXY1Qk1Rcnpnek45d2xYamlMY0prdEdnZUNrcVFTNk9pdmJGY1lOUnFKbmo3RjJLNUNiNklpSUNranpwT3ZLdUg4NGdTem04RDAweXdidVBMNkNScEFrNWNrQjY?oc=5",
@@ -326,17 +469,6 @@
       "publishedAt": "2026-12-30T09:40:00Z"
     },
     {
-      "id": "deb6b2da6676",
-      "title": "해킹 잇따르는 프랑스…하원·총선정보 사이트도 피해",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZYnFtTmp0OUtVcmU4X09JNEZvRXNyV0o1ZmdpNEtVSVFwaUE0R0dUWU5yWFVaWnJnQUI3cFlERV9ZSVEzRXhhLS15UlotQmNvQVNYMDdOOVR3VlnSAWBBVV95cUxQN05vQ0NGMVpZdXpOZUlWNUZ1Y3lYV0dqWVpvTUZON1VSeDZKT0gxZWxyNWZEY3hDTXh5Rzg1aFB5WllkNkZhWHoydzh1cjlqSVRMS1FCV0xhdFhKVjZUR20?oc=5",
-      "source": "연합뉴스",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T09:25:51Z"
-    },
-    {
       "id": "9b122461cf71",
       "title": "쿠바에 집착하는 미국…트럼프 ‘돈로주의’, 카리브해 수렁에 빠지나",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZXpyVTd5QjFsMC1IeVJYOEh3M3l0ai1OQlZ2dlZ0SU9hbmRrbXQ4Rkt3WHluRGZ3REhHbVliY0lFSFE0X3M1WXlVcVpNN1pLelFwNVhNd2Iwd1JxQi15UjV5Qm5aenlKMGxFOVAyd0hqbzFDUTR6MTd1eHBNRFQyX3FR?oc=5",
@@ -346,17 +478,6 @@
       "lang": "ko",
       "summary": "",
       "publishedAt": "2026-12-30T09:06:00Z"
-    },
-    {
-      "id": "95feb12ffc1a",
-      "title": "노무라 \"소비 2분기 연속 위축 가능성…한은 금리인상 3.25%서 종료\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZVjExc1VZUmZzcmhVeFNBNnJ5LWhBZTVWMTk0ZjNETHBKbVZjV0hCaTF1Q3dQSHBMajVraDFnUWFhSzU1eXRyQlRTVjc5d3c0eVZXcXE1WHlwVGVDZ25rbVZEaEVCZlNyZHdZcXNYVWg?oc=5",
-      "source": "연합인포맥스",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T09:01:29Z"
     },
     {
       "id": "ae8da3448c80",
@@ -370,48 +491,15 @@
       "publishedAt": "2026-12-30T09:01:00Z"
     },
     {
-      "id": "10a284407c38",
-      "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYnBrNWhpMVZ2ajlEMmhCdzJGZkFCWFZiNXA2QUZaVmNnWklJVzZxMzd0cDA1NzhwTmhsQUlHcEd0dWxHNDdSOTREVTVORGdUb1B4Y3dBMHlkVzVQY2FtRW9FaDJrWDFvU3ZfUlU3QVJfa1hsdGZnVVZud2taZm9Jdm5TNmN1M1doZUgtME1HdUZ0VTdlOGVnYURkVGlWRkN0UkFyT1BpakFWaTVveEtjZVRueU5tdVUtUm1kb0tzZTF1ZTdhSHIxbjQzcmxzSjFqeGdFeXVB?oc=5",
-      "source": "한국무역협회-KITA.NET",
+      "id": "99c30e2d31d8",
+      "title": "거시 경제 지표는 좋지만…중견기업 내년 초 경기전망 ‘부정적’",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rMnlMS254R1dYZVppVUlGN2xqNlBuOC1pNDEtSkR1WU1CZGU2YXo4Y3VhLXFyODA3azVJdjE4MEh4QUJDZkdTVG9KZzd5dFdaRlI1dFVqcDhyMkE?oc=5",
+      "source": "KBS 뉴스",
       "feed": "gnews-kr-business",
       "category": "economy",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-30T08:58:19Z"
-    },
-    {
-      "id": "340f34559cf9",
-      "title": "'10억→15억' 서울 아니었다…집값 상승 1위 찍은 동네",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hYm5ybVR3Y19DSmhONi0wOXVqbU1BV192cDhTLUVmYUJDRW5EWFpyaE1BeGM5SVM0Y0tvOG5UYmxHZVZ0eVp5Yk9hWU5RWU15MW42S1FMS0d4QQ?oc=5",
-      "source": "한국경제",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T08:46:52Z"
-    },
-    {
-      "id": "53c2f14da3b0",
-      "title": "개미들 천불나게 하는 통계... 올해 코스피 상승률 22.9%로 주요 20國 중 1위",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSC14ZmhLeHNmOWZ4dnpla2t0THNDd21aWEtlRzhaTW1CY3l4VDhoWU92cFZxVzBuSVBsUEZOdWhwWFJsRDM5VGxfclRORm9HZE5nY01RcVVKS0tkX2phYnlKc0lZZkk0MHhtVkFMSldEcUo0emRSeWFTODRPWVVweQ?oc=5",
-      "source": "조선일보",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T08:40:04Z"
-    },
-    {
-      "id": "63d222e2359b",
-      "title": "[속보]SK하이닉스, 9.3조원 규모 DUV 장비 확보…메모리 생산 대응",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TTG8xbDlkSGVSMjJENmJQU0x5VndpaWRmbGNPbGl6VkoyWFZZQ1ZJZm1adFpEQnJfYUk2b2dJRm1OdkF2am9nMUdLd0N1QzNJ?oc=5",
-      "source": "문화일보",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T08:31:36Z"
+      "publishedAt": "2026-12-30T08:40:00Z"
     },
     {
       "id": "bf4665dfbf60",
@@ -425,15 +513,15 @@
       "publishedAt": "2026-12-30T08:25:19Z"
     },
     {
-      "id": "d658a476bf72",
-      "title": "공정위, 네이버·두나무 기업결합 불허…“경쟁 제한 우려 중대”",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HeUhzTXNFU2ZZclRDYmtlNDZGT2JnVGx3WENiMEZoakhfNjl0UlJmcGNZb0xndGFYTTlqTkkyYnFIaV9Ka0g4ZGdERHZLYkEtWFJXVzhZa0Z6ZTdkUDJESHI1M1RBbXIyb0ViLUMzNzFuUQ?oc=5",
-      "source": "한겨레",
+      "id": "40e35c081ff6",
+      "title": "코스피, 2년째 G20 주가 상승률 1위…반도체 파워에 22.9% 올라",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42QUVhRlJKRGRnTG16TWRuYUNSTHhnd2pfZzVnX0lxaC1BY0VyRUpuRUY2LTFaUm1JQ1ltdEotYnZoM3d3Uy1MVHd1aXB1d09jZEVUZkRzWmYxamhiN2dMeWtMa21NOHkxVWVOaFVYSzA?oc=5",
+      "source": "연합인포맥스",
       "feed": "gnews-kr-business",
       "category": "economy",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-30T08:25:00Z"
+      "publishedAt": "2026-12-30T08:23:18Z"
     },
     {
       "id": "4207704ebbb0",
@@ -447,17 +535,6 @@
       "publishedAt": "2026-12-30T07:30:02Z"
     },
     {
-      "id": "f730001bac5d",
-      "title": "유한양행, AI 신약개발 플랫폼 '유니버스' 구축 진행",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YbkVyVlRtNUFJMV9OMmxDSm9HSjc2cnpQVFhIamJRZHF0S2FkODYydDh0UWxFYnBqUi1oeWZfejJEdjhTNl9MdkJQM0ZqM3JNaVpfck1CRQ?oc=5",
-      "source": "MEDI:GATE NEWS",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T07:20:00Z"
-    },
-    {
       "id": "6ffe4d96718b",
       "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
       "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
@@ -469,147 +546,37 @@
       "publishedAt": "2026-12-30T07:09:20Z"
     },
     {
-      "id": "8922aca306b4",
-      "title": "강준현 의원·조상호 시장 \"한국은행 등 27개 기관 세종이전 총력지원\"",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtZXRzd2VSVTI0Q1RWU3Q5clQtUTNMVnkwalMyLV9rQzNUbDlhclNkS2JDSDFWcFY4cWhFWHR4Y0tUUG1odC1hWVhoaUx5ZzZBNWpSRGR4bXdxNDBjbjBISW9za0Nxc1k?oc=5",
-      "source": "연합뉴스TV",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T07:08:00Z"
-    },
-    {
-      "id": "587731f7c54f",
-      "title": "中, 남중국해 영유권 분쟁 해역서 무력시위…日, 견제 강화(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55VGc0UEVUaVdvYUhRaWxwNWR2OXFCMGlxLXFQdVhjNmotTjd5XzZlVHR6VDg2eVRxNFFsS0U2UlQ0d3M1S0xaeEd1RE5SbDZORjl3UXY2THdhV2fSAWBBVV95cUxQZlJyQWczQmI5YjJST1NqaFJQWmlwOHBMVW1OT1Q5UndyZ0htbXNVZ3gyMWVWUjRxZGJ5cEF4aDFOd2NqSUZXQUhjTzlVdW45TEhPcU02X21OUmppaUVWb1U?oc=5",
+      "id": "027f57f25aab",
+      "title": "네타냐후, 총리 관저 퇴거 거부…신임 총리는 호텔 생활",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwdnBEbFRWYU5WYU1JZGlscDltRks0bzJDQXVWMDhiUmFCMUt4aDB1amVCcm53NjBUb0luS0dpYlM5aGtsQ2xfaE5qdEctOVBuZDBidTl4d3NuQW_SAWBBVV95cUxOUW5Xa1VibkEtNmx1eU5sVDF0WDNjbk1vRlFpd01Da0FKc25vWUVsNzIzajlLSVNjbzVpVlF0MUp2QWE2bS1NTEc5S3pYVDZFSl9ZT0xvdXhVWE9HNFcwRFc?oc=5",
       "source": "연합뉴스",
       "feed": "gnews-kr-world",
       "category": "international",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-30T07:01:48Z"
+      "publishedAt": "2026-12-30T05:49:03Z"
     },
     {
-      "id": "df2f4cdbf623",
-      "title": "밴스, 이스라엘 안보보좌관과 이란전 향방 논의···“트럼프, 전투 재개 여전히 고려”",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zSkNESUxXUDlsZzY4YWJOTUduZVJxVkVjbHJuTnJFQWxfcTVLYWZrSXpCYVo5dTROYm01aHJTWVdXOXdDXzVDNEtqbEVsbXRobkZSMjhDVVJvd9IBX0FVX3lxTFBlcFBNSnBVQTdYdEtFeUtYMFdzcDkzZTdRa2t1bTJ5TU9PQlRJN1NxYktyWkFER0luZjZscFFDQ1NKRzRNaVJNM3BuTTdKMDZXQmVlU1JWcnowSkF5Z0hJ?oc=5",
-      "source": "경향신문",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T06:54:00Z"
-    },
-    {
-      "id": "93a1f7e1fdd4",
-      "title": "[도쿄환시] 달러-엔, 상승 후 보합으로 되돌림",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CeVZPcGd2c0RxdWMtbXBVUlhmSUpHcjFtRlVIWnZuRTU3YldrOWdQVGlxdEp1RUo5OURHZmpnaXdEeEhhRjA4Vnc4REdVcFJTazBfd0hwbUFENm1QeFNxVlBJQU42dWFxQm05NmR2SEQ?oc=5",
-      "source": "연합인포맥스",
+      "id": "e98a7bf425d1",
+      "title": "공정위, 네이버·두나무 합병 불허…시장 독과점 우려",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUaWZTakJpSVpCSHZIU2pfMUxEdTdzdTZBSmh0cllSVWpINHVBOVJOTUhMV0hFNFFBdVItcTRjQkhiU2tYMTFEM25YYXZwOUUxbWNzSEE2NEhMeTDSAWBBVV95cUxOZ3JvTkpJTExzUm9JcHpkVF9lV1ppUWw0R1hxNmoyTDFDb1BKVWhFdTZwZ09lNGVpa21yclJRanhsaVh0aTg3cEpzTkpRc1M4MkxQUUFqaGIzSXFhR3o2ZVk?oc=5",
+      "source": "연합뉴스",
       "feed": "gnews-kr-business",
       "category": "economy",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-30T06:50:23Z"
+      "publishedAt": "2026-12-30T03:00:05Z"
     },
     {
-      "id": "71da71263801",
-      "title": "[단독] 모두의AI, 답변 신뢰도 논란... 출처가 진짜 ‘나무위키’였다",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU1pnUExYb3hQOXNFc3dPNDJBSWdvWG1fbm1GZTRObDVWUGVlaERTeUlQc2RGU0YzbUpnU2c5TDhzUTl0QmJUa0lLdDRFcEpBZklETlJDdmpYOWtGd2lFclR5dHdhUVV1ZUp2UFQ4Y1E2Rm5Yak9yZ0hDVTdFazlnWVA4VQ?oc=5",
-      "source": "조선일보",
+      "id": "dcf961533946",
+      "title": "국채 금리 상승에 뉴욕증시 하락, 구글 AI 코드 탈취",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZdFUzbG9CWFJ5RjFYWkJKelFha0lvVFhmb1FqSnVvaWZEWlBwekZWWkQwZWRQVHZ0dDRUcHJ4UnFrcFdHM3QxYlFzUUl2aUZSb3J1QWRsU1g?oc=5",
+      "source": "네이버페이 머니스토리",
       "feed": "gnews-kr-business",
       "category": "economy",
       "lang": "ko",
       "summary": "",
-      "publishedAt": "2026-12-30T06:42:00Z"
-    },
-    {
-      "id": "cc3da026cd37",
-      "title": "美서 대만군 F-16 2대 충돌로 화재…美는 \"미군 소속\"",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fa19TVEhYTkh6NGI2ek5SN0FydGNTMy1PWjR5S2VsZFVWN3BjdEZEb0I4QVRrUk14cndPQU9zcHI4LVpHNVk3UzFHM1Jac21EVUE2MUQxOHNkVGRrb3BHb0hVRG5VV0E?oc=5",
-      "source": "연합뉴스TV",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T06:30:00Z"
-    },
-    {
-      "id": "3b647f34995c",
-      "title": "\"美, 이란전 개전 앞두고 주한미군 의료진까지 긴급 차출\"",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BNGFkVVlyNTYzdWxBVmlZNDdwRlBHRzZIckZFRFdkeE1lSWlsMGYtVTdNSEFReUN4U1JPYUZKbzFTUVAwamZ1QUI5UGlUUkllV01xMWxmM0I?oc=5",
-      "source": "뉴스1",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T05:05:52Z"
-    },
-    {
-      "id": "8ebdec0c2553",
-      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "feed": "bbc-world",
-      "category": "international",
-      "lang": "en",
-      "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
-      "publishedAt": "2026-12-30T05:02:01Z"
-    },
-    {
-      "id": "a66eb4e2da19",
-      "title": "내년 첫 중소기업 경기전망 76.5…넉 달 연속 하락",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oNkdGNXloZ3R5enZ0a2J4azg3WmdrZVhVU1V3eW5WTDNnaTcxOGw2Z2NYRDhhbnhGLVdEb2pGT2ZodHo3THRxb2toVWZxdw?oc=5",
-      "source": "전자신문",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T03:00:00Z"
-    },
-    {
-      "id": "c0363ce557d0",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "feed": "bbc-world",
-      "category": "international",
-      "lang": "en",
-      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "publishedAt": "2026-12-30T02:07:07Z"
-    },
-    {
-      "id": "decb12321159",
-      "title": "핀란드로 날아든 러 미사일, 진짜 실수였을까…푸틴, 이례적 ‘사과’했지만",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT1hSWXJXbk9sV0hZM2VYTTFzSnpVNWc4M3NVd0FnV0I3aElERlVJMTF3X0tZSlVDeHRIZU5QRTFfUXlhWW5ySFNDQzNjMEFGejNwWll5WmJtSWhua05vZVpXbDJDY1U3REZxblllQ1M4T185ZkQyUEJ3S1BFOVRla3lXMFNpanV4SFhlTHU3QWQxWC1ic0Y1OWF2SGYzdw?oc=5",
-      "source": "조선일보",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T02:01:09Z"
-    },
-    {
-      "id": "ad3db72210c7",
-      "title": "구글, 해킹으로 '제미나이4' 코드 유출…비공개 AI도 피해",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YVjB3ZVpSbWtfaXJieDRNUmZDSEV3bDhpSEktVUtoVG9faGxlVVg2UEVYQTlOSDJzTGlWd3VVRGdVSm9YejMyY1ppZWlydHJXVExhSEpR?oc=5",
-      "source": "지디넷코리아",
-      "feed": "gnews-kr-business",
-      "category": "economy",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-30T00:33:19Z"
-    },
-    {
-      "id": "e32181adf2c3",
-      "title": "미 정부도, AI도 고립 [12/30 G모닝]｜Global Money Club",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fb184VnBzZVkyRU5RbEFPeDl3WldWM0RPdnR2anh6MXZMOW5UZWVSbk9tbmhQa3FkMTczcVBYeGdlYTlsU053TTFES294Wm9iWGFXT0s0NFF0eTA?oc=5",
-      "source": "중앙일보",
-      "feed": "gnews-kr-world",
-      "category": "international",
-      "lang": "ko",
-      "summary": "",
-      "publishedAt": "2026-12-29T23:02:57Z"
+      "publishedAt": "2026-12-30T00:24:38Z"
     },
     {
       "id": "2790f7b52f60",
@@ -621,6 +588,28 @@
       "lang": "ko",
       "summary": "",
       "publishedAt": "2026-12-29T22:35:59Z"
+    },
+    {
+      "id": "80c723b1e976",
+      "title": "내년 집값 하락 vs 상승?...2027년 새해 부동산 시장 전망은 [스타트 경제]",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvRTJoS2ZZSTdfRmd4OVNQZUlMeU1tM1hlck5yZXFySkdPYnFqT18wa01pSEQ3YXlhLURjd2gwUGVUbHRQRjBGUUx5dUVMc2RObWRJSWdsa3FsemlMaUE?oc=5",
+      "source": "YTN",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-29T22:27:00Z"
+    },
+    {
+      "id": "8ac57bdefde8",
+      "title": "동탄 집값 올해 31.6% 뛰었다… 매매·전세 상승률 전국 1위",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSHRtSUFoOHdDY3dvWVhmVHpPX3BFUkp3TFpRazdwb3hRUXpnYTlZSnBEMHNONjlfZUxSU1RwdkdERkE0NkNOa09qc1dRRGkyVzZrWXdWUnZwaG9ZRUYtVnd4ak1NdFFyS2VQbFpEbXc5MmxkZ3ZmR25vd3pTQl9hM2owenhqSW56WWVTZG5SSWJjaGxiSEtxeQ?oc=5",
+      "source": "Chosunbiz",
+      "feed": "gnews-kr-business",
+      "category": "economy",
+      "lang": "ko",
+      "summary": "",
+      "publishedAt": "2026-12-29T21:00:00Z"
     },
     {
       "id": "e722198b06cd",
